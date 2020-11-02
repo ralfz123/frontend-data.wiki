@@ -1,4 +1,7 @@
 ##### 02/11/2020
 Het is me gelukt om data te fetchen dmv een API. Ik kan nu de data loggen in de console log van de browser. Dat geeft een goed gevoel en geeft mij motivatie om door te gaan.  
 Vandaag wil ik verder met het opschonen van de RDW datasets.   
-Ook heb ik vandaag een 'D3 Gotcha' les gehad over de tips en tricks van D3. Hierin heeft Danny de Vries veel over D3 uitgelegd. Het is bijvoorbeeld handig om een bundler (rollout) te gebruiken als je aan de slag gaat met het importeren en exporteren van D3 modules.
+Ook heb ik vandaag een 'D3 Gotcha' les gehad over de tips en tricks van D3. Hierin heeft Danny de Vries veel over D3 uitgelegd. Het is bijvoorbeeld handig om een bundler (rollout) te gebruiken als je aan de slag gaat met het importeren en exporteren van D3 modules.  
+`Continuous` = oneindig veel tussenstappen
+
+`Discrete` = vast aantal tussenstappen
