@@ -1,0 +1,2 @@
+##### 02/11/2020
+Het is me gelukt om data te fetchen dmv een API. Ik kan nu de data loggen in de console log van de browser. Dat geeft een goed gevoel.
