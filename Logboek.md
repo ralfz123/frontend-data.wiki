@@ -8,4 +8,5 @@ Ook heb ik vandaag een 'D3 Gotcha' les gehad over de tips en tricks van D3. Hier
 
 ***
 ##### 03/11/2020
-Vandaag heb ik een `Number()` methode toegepast in mijn `.map()` methode. Dat is goed gelukt, met behulp van [Sam](). Dit heeft mij erg gemotiveerd om door te gaan. Mijn doel is om vandaag alle data ready te hebben, zodat ik morgen met D3 aan de slag kan gaan.
+Vandaag heb ik een `Number()` methode toegepast in mijn `.map()` methode. Dat is goed gelukt, met behulp van [Sam](). Dit heeft mij erg gemotiveerd om door te gaan. Mijn doel is om vandaag alle data ready te hebben, zodat ik morgen met D3 aan de slag kan gaan.  
+Ik ga toch vandaag al aan de slag met D3, om erachter te komen wat het precies kan en wat ik ermee kan bereiken. Ik wil een barchart maken a.d.h.v. Curran zijn video's, dus ik ga daarmee aan de slag. Ik probeer fouten tegen te komen, zodat ik die morgen kan stellen bij het 'Vragen-over-D3'-college.
