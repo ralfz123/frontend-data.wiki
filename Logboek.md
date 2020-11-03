@@ -5,3 +5,7 @@ Ook heb ik vandaag een 'D3 Gotcha' les gehad over de tips en tricks van D3. Hier
 `Continuous` = oneindig veel tussenstappen
 
 `Discrete` = vast aantal tussenstappen
+
+***
+##### 03/11/2020
+Vandaag heb ik een `Number()` methode toegepast in mijn `.map()` methode. Dat is goed gelukt, met behulp van [Sam](). Dit heeft mij erg gemotiveerd om door te gaan. Mijn doel is om vandaag alle data ready te hebben, zodat ik morgen met D3 aan de slag kan gaan.
