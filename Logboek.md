@@ -14,7 +14,7 @@ Video van Curran gekeken over barcharts maken en was erg interessant. Opzich wel
 
 ***
 ##### 04/11/2020
-ddd
+Vandaag heb ik de Customizing Axes video van Curran gekeken. Ik heb hier veel van opgestoken en ik heb nu een sterke basis om vervolgens aan de slag te gaan met de RDW data. Verder heb ik nog wat schetsjes gemaakt van mijn concept voor morgen tijdens de Volkskrant feedback. Echter is mijn plan om morgen ook aan de slag te gaan met D3 inclusief mijn eigen RDW data. Hiervoor zal ik `parcer` moeten gebruiken om een eigen lokale server te starten. Ik heb namelijk het een en ander hier al over gehoord, maar nog niet mee gespeeld.
 
 ***
 ##### 05/11/2020
