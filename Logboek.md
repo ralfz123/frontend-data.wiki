@@ -18,8 +18,8 @@ Vandaag heb ik de Customizing Axes video van Curran gekeken. Ik heb hier veel va
 
 ***
 ##### 05/11/2020
-ddd
+Vandaag heb ik feedback gekregen van Xander van De Volkskrant. Dat was zeer inzichtelijk, omdat ik wel vastliep met concepten en met mijn onderzoeksvraag. Ik heb hier goede feedback op gehad en daardoor kan ik nu weer door. Ik zal morgen de feedback gaan verwerken en verder ga ik doorwerken met D3.
 
 ***
 ##### 06/11/2020
-ddd
+Vandaag ga ik de feedback verwerken en aan de slag met D3. Ook heb ik vandaag ingecheckt voor een 1-op-1-gesprek met Laurens, om de stand van zaken even door te nemen met het oog op volgende week vrijdag (eindoplevering).
