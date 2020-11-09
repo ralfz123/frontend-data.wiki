@@ -4,3 +4,6 @@ Ik heb geoefend met D3 door te kijken naar de video's van Curran Kelleher. Ik be
 
 Eerlijk gezegd vind ik de materie van D3 nog best wel pittig en zit mijn hoofd vol met vragen 'Hoezo gebruiken ze dit?', maar ik heb er vertrouwen in dat ik dat door veel te oefenen wel steeds beter onder de knie krijg.
 
+### Vizhub
+Ik heb op Vizhub het een en ander met D3 gedaan om een statische datavisualisatie maken. Ik vond het vrij pittig, maar zeer leuk om iets visueels te maken van data. Dit is mijn [Vizhub profiel](https://vizhub.com/ralfz123/).
+
