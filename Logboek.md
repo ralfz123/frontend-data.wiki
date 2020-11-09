@@ -22,4 +22,5 @@ Vandaag heb ik feedback gekregen van Xander van De Volkskrant. Dat was zeer inzi
 
 ***
 ##### 06/11/2020
-Vandaag ga ik de feedback verwerken en aan de slag met D3. Ook heb ik vandaag ingecheckt voor een 1-op-1-gesprek met Laurens, om de stand van zaken even door te nemen met het oog op volgende week vrijdag (eindoplevering).
+Vandaag ga ik de feedback verwerken en aan de slag met D3. Ook heb ik vandaag ingecheckt voor een 1-op-1-gesprek met Laurens, om de stand van zaken even door te nemen met het oog op volgende week vrijdag (eindoplevering). 
+Het gesprek met Laurens was erg inzichtelijk, want ik liep een beetje vast met mijn concept. De feedback is [hier](https://github.com/ralfz123/functional-programming/wiki/Proces#gesprek-met-laurens-06112020) te vinden.
