@@ -2,4 +2,4 @@ Welcome to the frontend-data wiki!
 
  
 - [ ] Alles van FD verwerken in FP wiki❗
-- [ ] Link naar FP wiki **hier** neerzetten❗
+- [De link](https://github.com/ralfz123/functional-programming/wiki) naar mijn Functional Programming wiki
