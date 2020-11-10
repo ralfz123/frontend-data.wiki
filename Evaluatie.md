@@ -1,0 +1,5 @@
+- Hoe vond ik het gaan?
+- Hoe heb ik het ervaren?
+- Wat ging goed?
+- Wat ging slecht?
+- Wat kan ik de volgende keer beter doen?
