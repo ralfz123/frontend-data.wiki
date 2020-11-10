@@ -28,3 +28,7 @@ Het gesprek met Laurens was erg inzichtelijk, want ik liep een beetje vast met m
 ***
 ##### 09/11/2020
 Ik ben begonnen met het implementeren van een bestaande map projection voor mijn D3 project. Deze week wordt erg druk, omdat vrijdag de opleverdatum is. Het lukt me wel al om stappen te maken in het opzetten van files en de structuur van de files te bepalen.
+
+***
+##### 10/11/2020
+Vandaag had ik een erg slechte concentratie en motivatie. Ik vond het moeilijk om mijn aandacht erbij te houden na het lange college van Laurens vanochtend. Ik heb wel stukje codes geschreven en mijn wiki geupdated, maar daar houdt het ook bij op.
