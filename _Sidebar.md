@@ -1,4 +1,4 @@
-[_Home_](https://github.com/ralfz123/frontend-data/wiki)
+[**Home**](https://github.com/ralfz123/frontend-data/wiki)
 ## Intro
 - [...]()
 
