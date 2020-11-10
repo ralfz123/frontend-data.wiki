@@ -3,7 +3,7 @@
 - [...]()
 
 ## Proces
-- [D3](https://github.com/ralfz123/frontend-data/wiki/D3-oefenen)
+- [D3](https://github.com/ralfz123/frontend-data/wiki/D3)
 - [D3 workflow](https://github.com/ralfz123/frontend-data/wiki/D3-workflow)
 
 ## Bonus
