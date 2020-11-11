@@ -1,8 +1,6 @@
 Welkom op mijn Frontend-Data Wiki! 👋
  
-- [ ] Alles van FD verwerken in FP wiki❗. 
-
-Hier is [de link](https://github.com/ralfz123/functional-programming/wiki) naar mijn Functional Programming wiki
+Alle aanvulling naar aanleiding van de feedback van FP staat in de repository van FP. Die is [hier](https://github.com/ralfz123/functional-programming/wiki) te vinden.
 
 
 _Have fun met lezen_ 😄
