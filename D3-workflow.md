@@ -16,3 +16,6 @@ Ik ga de projection van [Rowin](https://github.com/RowinRuizendaal) gebruiken, o
 [imageVanKleuren]
 ### Interactie 🔥
 [GIFjeVanInteractie]
+
+Code convetie
+- modules: ik zou sowieso mijn code willen opdelen in modules, omdat mijn code daardoor veel overzichtelijker wordt en beter leesbaar en begrijpbaar voor een andere developer. Dit is mijn streven voor de toekomst
