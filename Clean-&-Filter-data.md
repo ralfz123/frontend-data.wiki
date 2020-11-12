@@ -1,3 +1,4 @@
+# Survey Data
 Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren van de Survey data van DV-2, omdat het een hele tijd geleden is dat ik heb gewerkt met JSON bestanden. Na veel onderzoek op internet gedaan te hebben en nagevraagd te hebben bij mijn medestudenten, ben ik er gelukkig wel uitgekomen. 
 
 Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kijken wat voor data ik voor ogen heb. Daarna wil ik een keuze maken welke data ik ga gebruiken. Dan zal ik hier een plan voor schrijven en uitwerken.
@@ -6,7 +7,7 @@ Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kij
 
 Het is me helaas alleen gelukt om 1 kolom op te schonen van de surveydata, omdat er andere aspecten van het project ook even goed aandacht nodig hadden en wegens privé redenen.
 
-## Map
+## `.map()`
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data. Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stapje duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
 
 ```javascript
@@ -47,11 +48,10 @@ const uniqueAnswers = myData.map(answer => answer[kolomNaam])
 
 console.log("Unique answers are:", uniqueAnswers)
 ```
-## Proces
+#### Proces
 Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke context.
-___
 
-### Filter een lijst met correct ingevoerde namen (zonder viezigheid)
+## Filter 
 Ik ben nu bezig met het filteren van alle namen op correcte invoer. Daarmee wil ik zeggen dat alle namen die zijn ingevoerd correct zijn en alle andere antwoorden incorrect. Incorrecte antwoorden luiden als: ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn.
 Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'.
 
@@ -77,6 +77,19 @@ name.indexOf(' ') < 1
 ```
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
 
+# Concept Data
+Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
+
+```javascript
+function filteredDataset(dataDay, dataEve) {
+	const cleanDataDay = dataDay.data.map((element) => {
+		const object = {};
+		object.point = element.point;
+		object.status = element.status;
+
+		return object;
+	});
+```
 ____
 
 ### Transform data
