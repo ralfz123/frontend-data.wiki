@@ -1,5 +1,36 @@
 > Door middel van een goede workflow te hebben en dus niet het wiel steeds opnieuw zelf te willen uitvinden, bespaar je tijd en ruimte voor andere dingen 🤓
 
+### Data structure
+Dit was eerst de datastructuur:
+```
+ data: [
+         {
+           point: {
+            lat: 52.21061864,
+            lng: 5.17506312
+         },
+           id: "28008b58-5a03-11ea-8ed4-42010a840fd0",
+           status: {
+            available: "2",
+            charging: "0"
+         },
+           power: 11040,
+           publicaccess: "Public"
+}
+```
+Maar hetgeen wat ik nodig was, waren maar een paar variabelen, Dus toen heb ik ervoor gekozen om deze variabelen uit de dataset te filteren. Dit heb ik gedaan door middel van [transformeren](https://github.com/ralfz123/functional-programming/wiki/Clean-&-Filter-data#transform-data)(nog niet af) deze datastructuur ervan gemaakt:
+```
+{
+ point: {
+  lat: 52.21061864,
+  lng: 5.17506312
+},
+ id: "28008b58-5a03-11ea-8ed4-42010a840fd0",
+ status: {
+  available: "2",
+  charging: "0"
+}
+```
 ### Folder structure
 Ik heb hier de folder structure van mijn project. Ik heb de files van de projection in een aparte map gezet, om er voor te zorgen dat de files en mappen overzichtelijk blijven. Hierdoor kan je ook gemakkelijker naar een fout opzoek.
 
