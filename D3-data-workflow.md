@@ -17,7 +17,7 @@ Dit was eerst de datastructuur:
  publicaccess: "Public"
 }
 ```
-Maar hetgeen wat ik nodig was, waren maar een paar variabelen, Dus toen heb ik ervoor gekozen om deze variabelen uit de dataset te filteren. Dit heb ik gedaan door middel van [transformeren](https://github.com/ralfz123/functional-programming/wiki/Clean-&-Filter-data#transform-data)(nog niet af) deze datastructuur ervan gemaakt:
+Maar hetgeen wat ik nodig had, waren maar een paar variabelen. Het was toen niet nodig om de overige variabelen mee te geven aan de client-side. Vandaar dat ik ervoor gekozen heb om de benodigde variabelen uit de dataset te filteren. Dit heb ik gedaan door middel van [transformeren](https://github.com/ralfz123/functional-programming/wiki/Clean-&-Filter-data#transform-data)(nog niet af). De datastructuur die ik uiteindelijk terugkreeg, was:
 ```
 {
  point: {
