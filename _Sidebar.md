@@ -1,12 +1,12 @@
-# Functional Programming 
+## Functional Programming 
 - [Intro](https://github.com/ralfz123/frontend-data/wiki/intro-fp)
 
-## Project
+### Project
 - [Debriefing 📄](https://github.com/ralfz123/frontend-data/wiki/Debriefing)
 - [Eerste inzichten 🤓](https://github.com/ralfz123/frontend-data/wiki/Eerste-inzichten)
 - [Onderzoek & Concept 🔍](https://github.com/ralfz123/frontend-data/wiki/Onderzoek-&-Concept-%F0%9F%94%8D)
 
-## Documentatie
+### Documentatie
 - [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F)
 - [Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
 
