@@ -106,6 +106,9 @@ Interessant om te zien welke regio's/gebieden laadpalen bevatten. Zo kun je de _
 
 [_Bron idee_](https://legacy.lib.utexas.edu/maps/europe/netherlands_pop_1970.jpg)
 
+#### Schets 4
+<img src="https://raw.githubusercontent.com/wiki/ralfz123/functional-programming/img/sketch_v5.jpg" alt="first-sketch" width="600px">
+
 ### Visualisatie vormen:
 - Map
 - Bubble plot (gaat mijn voorkeur zeer erg naar uit)
