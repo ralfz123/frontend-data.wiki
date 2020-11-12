@@ -1,1 +1,0 @@
-Functional Programming, _Tech Track_ | a project of [@ralfz123](https://github.com/ralfz123)
