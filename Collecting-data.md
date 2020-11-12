@@ -91,7 +91,7 @@ function newDataArray(dataArray, key) {
 
 ```
 
-### Datasets combineren dmv NPR
+<!-- ### Datasets combineren dmv NPR
 https://npropendata.rdw.nl/parkingdata/v2/   
 Shoutout to [Victor](https://github.com/BVictorB) en [Laurens](https://github.com/razpudding) voor dit stukje code en uitvinding. 
 De dataset is van een andere API endpoint (NPR)en hiermee kun je data ophalen die overeenkomt met de datasets van de RDW, maar die nog meer data toevoegt. Met het stukje code kun je de `staticDataUrl` van alle 7942 entries ophalen, waardoor je door middel van `.map()` of `.filter()` bepaalde stukken data (bv. capacity) op kunt halen.
@@ -143,7 +143,7 @@ Promise.all([data1, data2])
   	console.log(results)
   	//d3 ga visualiseren
 })
-```
+``` -->
 
 
 #### Verschil `Async Await` vs `Promise.all()` bij fetching
