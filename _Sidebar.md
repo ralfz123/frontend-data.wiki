@@ -8,7 +8,7 @@
 
 ### Documentatie
 - [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F)
-- [Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
+- [Functional Patterns 🔢](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
 
 ### Bonus
 - [Feedback 👥](https://github.com/ralfz123/frontend-data/wiki/Feedback-%F0%9F%91%A5)
@@ -19,9 +19,9 @@
 
 ### Proces
 - [D3](https://github.com/ralfz123/frontend-data/wiki/D3)
-- [D3 data/workflow](https://github.com/ralfz123/frontend-data/wiki/D3-workflow)
+- [D3 data/workflow 📊](https://github.com/ralfz123/frontend-data/wiki/D3-workflow)
 
 ### Bonus
-- [Logboek](https://github.com/ralfz123/frontend-data/wiki/Logboek)
-- [Evaluatie](https://github.com/ralfz123/frontend-data/wiki/Evaluatie)
+- [Logboek 📝](https://github.com/ralfz123/frontend-data/wiki/Logboek)
+- [Evaluatie 👨‍🎓](https://github.com/ralfz123/frontend-data/wiki/Evaluatie)
 - [Rubric](https://github.com/ralfz123/frontend-data/wiki/Rubric)
