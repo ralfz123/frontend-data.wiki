@@ -15,7 +15,7 @@
 - [Proces FP](https://github.com/ralfz123/frontend-data/wiki/Proces)
 
 ## Frontend data
-- [**Intro**](https://github.com/ralfz123/frontend-data/wiki)
+- [Intro](https://github.com/ralfz123/frontend-data/wiki)
 
 ### Proces
 - [D3](https://github.com/ralfz123/frontend-data/wiki/D3)
