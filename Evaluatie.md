@@ -1,3 +1,4 @@
+- Wat heb ik geleerd?
 - Hoe vond ik het gaan?
 - Hoe heb ik het ervaren?
 - Wat ging goed?
