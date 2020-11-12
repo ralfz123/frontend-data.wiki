@@ -19,7 +19,7 @@
 
 ### Proces
 - [D3](https://github.com/ralfz123/frontend-data/wiki/D3)
-- [D3 data/workflow 📊](https://github.com/ralfz123/frontend-data/wiki/D3-workflow)
+- [D3 data/workflow 📊](https://github.com/ralfz123/frontend-data/wiki/D3-data-workflow)
 
 ### Bonus
 - [Logboek 📝](https://github.com/ralfz123/frontend-data/wiki/Logboek)
