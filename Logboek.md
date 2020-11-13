@@ -43,4 +43,4 @@ Vandaag begonnen we met een peerreview. Ik deed dat met Sam Landsdaal. Dat heeft
 
 ***
 ##### 13/11/2020
-Helaas wijkt mijn concept iets af van het originele, maar het werkt wel zoals ik wil en dat ik het kan uitleggen. Ik wil eigenlijk ook nog de dataplots (`lng`, `lat`) plotten met de interactieknoppen 'Overdag' en ''s Avonds'. 
+Helaas wijkt mijn concept iets af van het originele, maar het werkt wel zoals ik wil en dat ik het kan uitleggen. Ik wil eigenlijk ook nog de dataplots (`lng`, `lat`) plotten met de interactieknoppen 'Overdag' en ''s Avonds'. Het is me gelukt om met D3 te plotten, alleen moet ik op zoek gaan naar data over heel Nederland ipv alleen over Utrecht.
