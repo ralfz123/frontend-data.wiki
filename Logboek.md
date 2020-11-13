@@ -32,3 +32,15 @@ Ik ben begonnen met het implementeren van een bestaande map projection voor mijn
 ***
 ##### 10/11/2020
 Vandaag had ik een erg slechte concentratie en motivatie. Ik vond het moeilijk om mijn aandacht erbij te houden na het lange college van Laurens vanochtend. Ik heb wel stukje codes geschreven en mijn wiki geupdated, maar daar houdt het ook bij op.
+
+***
+##### 11/11/2020
+Ik heb een deel van de code gefixt met behulp van Gijs Laarsman. Daardoor is m'n code een stuk cleaner en snap ik ook wat ik doe. Verder heb ik mijn wiki nog geupdate, want dat was echt nodig omdat er nog veel ontbrak
+
+***
+##### 12/11/2020
+Vandaag begonnen we met een peerreview. Ik deed dat met Sam Landsdaal. Dat heeft veel verbeterpunten opgeleverd en veel duidelijkheid. Hierdoor heb ik houvast gekregen aan wat ik nog moest doen. Zo heb ik de hele FP wiki gecloned naar deze FD wiki en ervoor gezorgd dat alles goed te vinden is. Sam heeft mij vandaag geholpen met het data-ready maken van de dataset voor de implementatie van D3. Dat is gelukkig gelukt en ik ben een heel stuk verder gekomen met mijn kennis over data fetchen. Later ben ik aan de slag gegaan met D3 en is het mij gelukt om een map te plotten zonder gebruik te maken van een bundler (bundle.js bijvoorbeeld).
+
+***
+##### 13/11/2020
+Helaas wijkt mijn concept iets af van het originele, maar het werkt wel zoals ik wil en dat ik het kan uitleggen. Ik wil eigenlijk ook nog de dataplots (`lng`, `lat`) plotten met de interactieknoppen 'Overdag' en ''s Avonds'. 
