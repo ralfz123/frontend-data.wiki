@@ -1,6 +1,6 @@
 Na veel onderzoek, coderen, testen en data vergaren, ben ik op een punt gekomen waar ik een beslissing heb gemaakt voor mijn concept. Ik laat op deze pagina zien waarom en hoe mijn concept afwijkt van mijn originele concept.
 - [Originele concept](#originele-concept)
-- [Nieuwe (afgeweken van het originele) concept](#nieuwe-concept-afgeweken)
+- [Nieuwe (afgeweken van het originele) concept](#nieuw-concept-afgeweken)
 
 # Originele concept
 ## Onderzoeksvraag
