@@ -5,7 +5,7 @@
 - [Debriefing 📄](https://github.com/ralfz123/frontend-data/wiki/Debriefing)
 - [Eerste inzichten 🤓](https://github.com/ralfz123/frontend-data/wiki/Eerste-inzichten)
 - [Onderzoek & Concept 🔍](https://github.com/ralfz123/frontend-data/wiki/Onderzoek-&-Concept-%F0%9F%94%8D)
-- [Uiteindelijke concept ✅](https://github.com/ralfz123/frontend-data/wiki/Uiteindelijke-concept#nieuw-concept-afgeweken)
+- [Uiteindelijke concept ✅](https://github.com/ralfz123/frontend-data/wiki/Uiteindelijke-concept)
 
 ### Documentatie
 - [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F)
