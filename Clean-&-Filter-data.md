@@ -28,13 +28,18 @@ function getAnswersForQuestion(answers, question) {
 Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map` methode. Deze code is een stuk eenvoudiger te schrijven en functioneert eigenlijk hetzelfde als manier 1. 
 
 ```javascript
-let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
-let lijstAntwoorden = getAnswersForQuestion(myData, kolomNaam)  // Hoisted invoked function with 2 parameters - myData refers to survey data
+let kolomNaam = "grootteSlaapkamer" 
+let lijstAntwoorden = getAnswersForQuestion(myData, kolomNaam)  
 
 function getAnswersForQuestion(answers, question) { 
-    return answers.map(answer => answer[question]) // it takes the first parameter and transfers all answers from that one question (2nd parameters) in one new Array
+    return answers.map(answer => answer[question]) 
 }
+console.log("Grootte van de slaapkamer is:", lijstAntwoorden);
 ```
+#### Output:
+
+<img src="img/FP-grootteSlaapkamer.png" alt="" width=1000px>
+
 
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
 
@@ -52,6 +57,11 @@ console.log("Unique answers are:", uniqueAnswers)
 Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke context.
 
 ## Filter 
+
+#### Before:
+
+<img src="img/FP-alleNamen-before.png" width="1000px">
+
 Ik ben nu bezig met het filteren van alle namen op correcte invoer. Daarmee wil ik zeggen dat alle namen die zijn ingevoerd correct zijn en alle andere antwoorden incorrect. Incorrecte antwoorden luiden als: ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn.
 Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'.
 
@@ -76,6 +86,10 @@ Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker
 name.indexOf(' ') < 1
 ```
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
+
+#### Output:
+
+<img src="img/FP-alleNamen-after.png" width="1000px">
 
 # Concept Data
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.

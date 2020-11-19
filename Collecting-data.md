@@ -145,8 +145,49 @@ Promise.all([data1, data2])
 })
 ``` -->
 
+### Promise.all
+Ik heb de bovenste code niet meer gebruikt, omdat het uiteindelijk niet lekker aansloot bij mijn casus. Ik wilde namelijk 2 datasets fetchen, en die samen mergen in 1 array. Ik heb hiervoor de methode `Promise.all()` gebruikt, omdat deze methode een aantal promises als input neemt en 1 single promise returnt. 
 
-#### Verschil `Async Await` vs `Promise.all()` bij fetching
-`Async await` --> kan geen 6 calls. Syntax Sugar bovenop promises.   
+
+###### Code
+```javascript
+const endpointOne = 'https://raw.githubusercontent.com/ralfz123/frontend-data/main/d3/data/dataDay.json'; // Data from a Day - 08:00h
+const endpointTwo = 'https://raw.githubusercontent.com/ralfz123/frontend-data/main/d3/data/dataEve.json'; // Data from a Eve - 20:00h
+
+// Fetching data
+// Receiving data using fetch()
+const dataDay = fetch(endpointOne).then((response) => response.json()); // Parses JSON data
+const dataEve = fetch(endpointTwo).then((response) => response.json()); // Parses JSON data
+
+// Getting both datasets through an Promise.all (is solved when all promises above get resolved)
+Promise.all([dataDay, dataEve]).then((response) => {
+	let [dataset1, dataset2] = response;
+	filteredDataset(dataset1, dataset2);
+});
+
+// Clean data - makes new array with needed data variables
+function filteredDataset(dataDay, dataEve) {
+	const cleanDataDay = dataDay.map((element) => {
+		const object = {};
+		object.point = element.point;
+		object.status = element.status;
+
+		return object;
+	});
+
+	const cleanDataEve = dataEve.map((element) => {
+		const object = {};
+		object.point = element.point;
+		object.status = element.status;
+
+		return object;
+	});
+
+	const combinedData = [cleanDataDay, cleanDataEve]; 
+  ```
+
+
+##### Verschil `Async Await` vs `Promise.all()` bij fetching
+`Async await` kan geen 6 calls. Syntax Sugar bovenop promises.   
 `Promise.all()` kan beter omgaan met error handling, geeft allemaal in 1 keer de error ipv async await dat doet. 
  Bij `async await` namelijk weet je nooit welke promise een error heeft gegeven. 
