@@ -1,4 +1,4 @@
-### Enter-Update-Exit 
+# Enter-Update-Exit concept
 Als je aan de slag gaat met D3, is het van cruciaal belang om te weten wat de Enter-Update-Exit methode inhoudt. Dat maakt D3 namelijk zo intelligent en krachtig. We beginnen natuurlijk met een `<div>` die daarbinnen ook een aantal `<div>`'s heeft. Dat ziet er dan zo uit:
 
 ###### Voorbeeld code
@@ -66,5 +66,69 @@ d3.select('.wrapper')
   .remove('div')
 ```
 
-#### Update() + call()
-Concept: als ik de filterknoppen aan/uit zet van 'dag' en 'avond', dan update hij de datavisualisatie. [Code volgt nog]
+# Update pattern in mijn dataviz
+Het updaten van de dataviz gebeurt op het moment dat je bijvoorbeeld een filteroptie aanklikt. Ik heb dat in mijn eigen project toegepast op het moment dat ik op de filterknop "Bezet" druk, dat hij dan alle bezette laadpalen laat zien. Hij moet er dan ook voor zorgen dat hij dus **alleen** deze data laat zien en niet de andere data, want die moet verwijderd worden. Hij laadt dus de nieuwe data in en plot deze data opnieuw op de kaart. De overige data wordt verwijderd. Dit proces gaat vervolgens zo in zijn werk:
+
+
+1. Eerst wil ik de data plots plotten op de map. Dat doe ik door eerst de data in te laten, dan `.enter()` en daarna circles aan te maken ( `.append(circle)` ). Vervolgens door de x- en y-coördinaten aan te geven tekent hij de dataplots.
+
+```javascript
+function dots (dotData) {
+		const g = d3.select('g')
+		const projection = d3.geoMercator().scale(6000).center([5.116667, 52.17]);
+	
+		g.selectAll('circle')
+		.data(dotData)
+		.enter()
+		.append('circle')
+		.attr('cx', function (d) {return projection([d.point.lng, d.point.lat])[0];})
+		.attr('cy', function (d) {return projection([d.point.lng, d.point.lat])[1];})
+		.attr('r', '.2px')
+		.attr('class', 'circle')
+		.attr('fill', 'rgba(10,10,230,0.623)')
+		.attr('stroke', 'rgb(10,10,235)')
+  }
+```
+
+
+2. Op het moment dat ik op een filteroptie klik (in dit geval "Bezet"), dan wordt er een functie ( `updatingMapBusy` )aangeroepen die de data filtert en die data stuurt hij vervolgens naar de functie die het update pattern is, namelijk `function reassignDots(data, color, strokeColor)`.
+
+```javascript
+	d3.select('input#busy') // Filterbutton "Bezet" via DOM
+	.on("click", function clicking() {
+		updatingMapBusy(dotData)
+	});
+
+  function updatingMapBusy(data) {
+	  const chargingValues = data.filter(function(d){ return Number(d.status.charging) > 0 && Number(d.status.available >= 0)})
+	  reassignDots(chargingValues, "rgba(201, 14, 14, 0.541)", "rgb(179, 0, 0)")
+	}
+```
+
+
+3. In deze functie laadt hij eerst de nieuwe data in en daarna tekent hij de dataplots op de map doordat je na `.enter()` nieuwe cirkels 'append'. De overige cirkels die ik niet nodig heb laat ik verwijderen door `.exit().remove()`. Nu is de dataviz geüpdatet ✅
+
+###### Update pattern code
+```javascript
+function reassignDots(data, color, strokeColor) {
+		const dots = g.selectAll('circle') 
+		              .data(data) // Assign new data to the dots
+
+		dots
+		  .attr('cx', function (d) {return projection([d.point.lng, d.point.lat])[0];})
+		  .attr('cy', function (d) {return projection([d.point.lng, d.point.lat])[1];})
+		  .attr('fill', color)
+		  .attr('stroke', strokeColor)
+
+		dots.enter()
+		  .append('circle')
+		  .attr('r', '.2px')
+		  .attr('fill', color)
+		  .attr('stroke', strokeColor)
+		  .attr('cx', function (d) {return projection([d.point.lng, d.point.lat])[0];})
+		  .attr('cy', function (d) {return projection([d.point.lng, d.point.lat])[1];})
+					
+		dots.exit()
+		  .remove() // Removes not-needed dataplots
+}
+```

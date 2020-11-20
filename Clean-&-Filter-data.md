@@ -88,12 +88,28 @@ name.indexOf(' ') < 1
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
 
 #### Output:
-
 <img src="img/FP-alleNamen-after.png" width="1000px">
 
-# Concept Data
+# Concept - Dataset filteren
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
 
+### Dataset vòòr het filteren
+```
+{
+ point: {
+    lat: 52.21061864,
+    lng: 5.17506312
+ },
+ id: "28008b58-5a03-11ea-8ed4-42010a840fd0",
+ status: {
+    available: "2",
+    charging: "0"
+ },
+ power: 11040,
+ publicaccess: "Public"
+}
+```
+###### Code
 ```javascript
 function filteredDataset(dataDay, dataEve) {
 	const cleanDataDay = dataDay.data.map((element) => {
@@ -104,9 +120,23 @@ function filteredDataset(dataDay, dataEve) {
 		return object;
 	});
 ```
+
+### Dataset na het filteren
+```
+{
+ point: {
+    lat: 52.21061864,
+    lng: 5.17506312
+},
+ status: {
+    available: "2",
+    charging: "0"
+}
+```
+
 ____
 
-### Transform data
+## Transform data
 Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekomen dat het handiger is om **niet** de incorrecte antwoorden eruit te filteren, maar juist te transformeren naar `null`. De betekenis hiervan is dat dit element moedwillig is weggelaten. De reden dat ik het dus transform en laat staan is omdat ik dan de data-rows behoud. Dat is alleen maar fijn, anders filter ik gelijk de hele data-row weg en dat is zonde. Ik heb het opgelost met de [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) en dat bevalt mij erg goed, omdat het lekker overzichtelijk en fijn werken is.
 
 ```javascript

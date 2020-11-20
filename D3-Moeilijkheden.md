@@ -8,17 +8,17 @@ Ik was bezig met het opzetten van de filter functie van beschikbaar/bezet. Ik za
 		updatemap(realData[0])
 	  })
 	
-	
-	// Filter the data and make a new array with the filtered data
+	// Filter the data and make new array
 	function updatemap(data) {
 	 const availableValues = data.filter(function(d){ return Number(d.status.available) > 0 })
 	 console.log("Filtered values (>0): ", availableValues)
 ```
 
+#### Toekennen van classes dmv D3
+Ik wilde verschillende kleuren dataplots laten zien in mijn dataviz, maar ik had geen idee hoe ik dit moest doen. Toen ben ik gaan nadenken, samen met Rowin, over hoe ik dit zal gaan implementeren. Toen kwam ik erachter dat het kon met een functie die bestaat uit if else'jes. 
 
-#### Toekennen van classes
-Ook heb ik het toekennen van classes op verschillende dataplots gedaan mbv D3. Waarom? Omdat de dataplots verschillend moesten worden weergegeven op de kaart. Dat komt door de beschikbaarheid van de laadpalen. Er zijn 2 soorten dataplots: Groen (available) en rood (bezet). Dat is bepaald door de data die in de dataset zit.
-De code hiervoor is hieronder weergegeven:
+Omdat ik beschikbare laadpalen **groen** en bezette laadpalen **rood** wilde weergeven, heb ik een if else geschreven in de `.attr` methode van D3 om ze een eigen class mee te geven. Deze if else 'filter' methode filtert de "beschikbare" en "bezette" laadpalen eruit, door ze daarna een (beschrijvende) class mee te geven. Vervolgens geef ik deze classes vorm door middel van CSS.
+
 ```javascript
 .attr('class', function filter(d) { 
 			if (Number(d.status.available) > 0) {
@@ -32,3 +32,5 @@ De code hiervoor is hieronder weergegeven:
 			}
 		})
 ```
+
+Achteraf heb ik dit niet meer gebruikt, omdat mijn dataviz issues had met het D3 update pattern en classes. Ik heb dit vervolgens opgelost door filteropties aan te maken en steeds wanneer je op zo'n filteroptie (Beschikbaar/Bezet) drukt, dan wordt een filter-functie aangeroepen die de data filtert (op "Beschikbaar" of "Bezet"). Vervolgens roept hij de update functie aan en levert hij de gefilterde data mee _inclusief_ de **kleur** van de gefilterde data (groen = beschikbaar, rood = bezet). [Hier]() kun je zien hoe ik dat gedaan heb en er staat stapsgewijs uitgelegd hoe het werkt.

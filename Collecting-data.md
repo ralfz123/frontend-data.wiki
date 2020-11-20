@@ -145,7 +145,7 @@ Promise.all([data1, data2])
 })
 ``` -->
 
-### Promise.all
+### Promise.all()
 Ik heb de bovenste code niet meer gebruikt, omdat het uiteindelijk niet lekker aansloot bij mijn casus. Ik wilde namelijk 2 datasets fetchen, en die samen mergen in 1 array. Ik heb hiervoor de methode `Promise.all()` gebruikt, omdat deze methode een aantal promises als input neemt en 1 single promise returnt. 
 
 
