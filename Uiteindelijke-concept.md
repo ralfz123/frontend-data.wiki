@@ -84,5 +84,5 @@ De waardes van deze twee variabelen opgeteld samen zijn het _totale aantal laadp
 _Datasets die misschien nog handig zijn:_
 * [PARKEERADRES](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data)
 
-#### Idee
+## Idee
 <img src="https://raw.githubusercontent.com/wiki/ralfz123/frontend-data/img/sketch-v6.jpg" width="800px">
