@@ -6,4 +6,5 @@ Ik heb de projection van [Rowin](https://github.com/RowinRuizendaal) gebruikt, o
 <img src="img/projection.png" alt="projection" width="500px">
 
 Ik heb deze later wel aangepast naar mijn eigen kleurencombinatie, omdat ik die wat meer bij mijn concept vind passen. De kleur groen straalt toch duurzaamheid en milieu uit en dat is in overeenstemming met 'elektrisch rijden'.
-<img src="https://raw.githubusercontent.com/wiki/ralfz123/frontend-data/img/interactie.gif" width="800px">
+
+<img src="img/map-v1.png" width="500px">
