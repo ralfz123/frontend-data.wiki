@@ -1,6 +1,6 @@
 > _Door middel van een goede workflow te hebben en dus niet het wiel steeds opnieuw zelf te willen uitvinden, bespaar je tijd en ruimte voor andere dingen_ 🤓
 
-## Data structure
+## Datastructuur
 Dit was eerst de datastructuur:
 ```
 {
@@ -49,7 +49,7 @@ Ik heb hier de mappenstructuur van mijn project. Mijn project begint eigenlijk i
 Je ziet een aantal plots op de kaart. Dit zijn parkeergebieden die laadpalen bevatten.  
 
 Je kan door middel van de filter functies kiezen;
-- Moment van de dag - de data van de ochtend (08:00u) of avond (20:00).
+- Moment van de dag - de data van de ochtend (08:00u) of avond (20:00u).
 - Status laadpalen - de beschikbare laadpalen of bezette laadpalen per parkeergebied.
 
 <img src="img/interactie.gif" width=1200px>
