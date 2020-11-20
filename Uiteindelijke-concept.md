@@ -34,7 +34,7 @@ Ik ben afgeweken van het originele concept, omdat door privé-omstandigheden het
 _Wat is het verschil qua drukte van elektrisch laden tussen dag en avond in de omgeving Utrecht?_
 
 ### Mijn assumpties bij de onderzoeksvraag
-Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont.
+Ik denk dat het in de avond veel drukker is met elektrisch laden dan in de ochtend, omdat in de avond iedereen thuis is en zijn/haar auto wil opladen. In de ochtend pakt iedereen zijn/haar auto en gaat ermee naar werk.
 
 ## Data
 #### Oplaadpalen.nl
