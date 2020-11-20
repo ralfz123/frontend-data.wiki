@@ -1,6 +1,6 @@
 > _Door middel van een goede workflow te hebben en dus niet het wiel steeds opnieuw zelf te willen uitvinden, bespaar je tijd en ruimte voor andere dingen_ 🤓
 
-### Data structure
+## Data structure
 Dit was eerst de datastructuur:
 ```
 {
@@ -29,7 +29,7 @@ Maar hetgeen wat ik nodig had, waren maar een paar variabelen, namelijk: `lat`, 
     charging: "0"
 }
 ```
-### Mappenstructuur
+## Mappenstructuur
 Ik heb hier de mappenstructuur van mijn project. Mijn project begint eigenlijk in het mapje `d3`. Dus vandaar dat ik mijn mappenstructuur alleen van d3 laat zien,
 
 `/d3`
@@ -44,8 +44,8 @@ Ik heb hier de mappenstructuur van mijn project. Mijn project begint eigenlijk i
    * [styles.css](https://github.com/ralfz123/frontend-data/blob/main/d3/styles.css)
 
 
-### Interactie 🔥
+## Interactie 🔥
 <img src="img/interactie.gif" width=800px>
 
-### Toekomstvisie code-based
+## Toekomstvisie code-based
 - Modules: ik zou sowieso mijn code willen opdelen in modules, omdat mijn code daardoor veel overzichtelijker wordt en beter leesbaar en begrijpbaar voor een andere developer.
