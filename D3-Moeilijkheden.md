@@ -1,4 +1,3 @@
-# Moeilijkheden
 ## Filter()
 Ik was bezig met het opzetten van de filter functie van beschikbaar/bezet. Ik zat daar een tijd mee te klooien, totdat ik de `.filter()` methode ontdekte. Het is een super slimme functie die de dataset filtert. Dus op het moment dat je een filteroptie (beschikbaar of bezet) aanklikt, moet het een functie aan gaan roepen die ervoor zorgt dat de data die _niet_ bij deze filteroptie horen, eruit worden gehaald. Dat is dus gelukt met deze code:
 
