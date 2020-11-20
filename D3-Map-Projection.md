@@ -6,7 +6,7 @@ Ik heb de projection van [Rowin](https://github.com/RowinRuizendaal) gebruikt, o
 <img src="img/projection.png" alt="map-Rowin" width="500px">
 
 
-
+#### Eigen saus
 Ik heb deze later wel aangepast naar mijn eigen kleurencombinatie, omdat ik die wat meer bij mijn concept vind passen. De kleur groen straalt toch duurzaamheid en milieu uit en dat is in overeenstemming met 'elektrisch rijden'.
 
 <img src="img/map-v1.png" alt="map-concept" width="500px">
