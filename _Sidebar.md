@@ -20,11 +20,11 @@
 
 ### Proces
 - [D3](https://github.com/ralfz123/frontend-data/wiki/D3)
-- [D3 Data/Workflow 📊](https://github.com/ralfz123/frontend-data/wiki/D3-data-workflow)
-- [Oefening 🔄](https://github.com/ralfz123/frontend-data/wiki/D3-Oefening)
-- [Map Projection 🗺](https://github.com/ralfz123/frontend-data/wiki/D3-Map)
-- [Update pattern 🔢](https://github.com/ralfz123/frontend-data/wiki/D3-Update)
-- [Moeilijkheden 🥴](https://github.com/ralfz123/frontend-data/wiki/D3-Moeilijkheden)
+  - [D3 Data/Workflow 📊](https://github.com/ralfz123/frontend-data/wiki/D3-data-workflow)
+  - [Oefening 🔄](https://github.com/ralfz123/frontend-data/wiki/D3-Oefening)
+  - [Map Projection 🗺](https://github.com/ralfz123/frontend-data/wiki/D3-Map)
+  - [Update pattern 🔢](https://github.com/ralfz123/frontend-data/wiki/D3-Update)
+  - [Moeilijkheden 🥴](https://github.com/ralfz123/frontend-data/wiki/D3-Moeilijkheden)
 
 ### Bonus
 - [Logboek 📝](https://github.com/ralfz123/frontend-data/wiki/Logboek)
