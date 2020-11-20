@@ -17,7 +17,7 @@ Dit was eerst de datastructuur:
  publicaccess: "Public"
 }
 ```
-Maar hetgeen wat ik nodig had, waren maar een paar variabelen, namelijk: `lat`, `lng`, `available`, `charging`. Het was toen niet nodig om de overige variabelen mee te geven aan de client-side. Vandaar dat ik ervoor gekozen heb om de benodigde variabelen uit de dataset te filteren. Dit heb ik gedaan door middel van [filteren](https://github.com/ralfz123/frontend-data/wiki/Clean-&-Filter-data#concept-data). De datastructuur die ik uiteindelijk terugkreeg, was:
+Maar hetgeen wat ik nodig had, waren maar een paar variabelen, namelijk: `lat`, `lng`, `available`, `charging`. Het was toen niet nodig om de overige variabelen mee te geven aan de client-side. Vandaar dat ik ervoor gekozen heb om de benodigde variabelen uit de dataset te filteren. Dit heb ik gedaan door middel van [filteren](https://github.com/ralfz123/frontend-data/wiki/Clean-&-Filter-data#concept---dataset-filteren). De datastructuur die ik uiteindelijk terugkreeg, was:
 ```
 {
  point: {
