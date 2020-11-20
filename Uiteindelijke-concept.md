@@ -28,7 +28,7 @@ Voor locatie van parkeergarages die je wil vinden, AreaId is dan je beste vriend
 - `GeoDataAsText` - (RDW) Dit is de omschrijving van de geo-coördinaten van de locatie van de parkeergebieden. Maar [Stan Bankras](https://github.com/StanBankras/functional-programming) heeft een functie geschreven dat de POINT en POLYGON waardes converteert naar geojson formaat.
 
 # Nieuw concept (afgeweken)
-Ik ben afgeweken van het originele concept, omdat door privé-omstandigheden het erg moeilijk voor mij was om met volle vaart en focus mij op dit project te concentreren. Daarom heb ik de onderzoeksvraag veranderd naar een wat 'eenvoudigere' vraag. Ook was de data die ik had gevonden helemaal niet meer relevant bij de nieuwe onderzoeksvraag. Toen heb ik samen met Laurens een nieuwe dataset gevonden, die achteraf alleen de data uit gebied Utrecht haalde. Daardoor heb ik mijn onderzoeksvraag ook moeten veranderen. Gelukkig maakt dat niet heel veel uit, want de werkwijze en uitwerking zijn even veel energie-vergend.
+Ik ben afgeweken van het originele concept, omdat door privé-omstandigheden het erg moeilijk voor mij was om met volle vaart en focus mij op dit project te concentreren. Daarom heb ik de onderzoeksvraag veranderd naar een wat 'eenvoudigere' vraag. Ook was de data die ik had gevonden helemaal niet meer relevant bij de nieuwe onderzoeksvraag. Toen heb ik samen met Laurens een nieuwe dataset gevonden, die achteraf alleen de data uit omgeving Hilversum haalde. Daardoor heb ik mijn onderzoeksvraag ook moeten veranderen. Gelukkig maakt dat niet heel veel uit, want de werkwijze en uitwerking zijn even veel energie-vergend.
 
 ## _Nieuwe_ onderzoeksvraag
 _Wat is het verschil qua drukte van elektrisch laden tussen dag en avond in de omgeving Utrecht?_
