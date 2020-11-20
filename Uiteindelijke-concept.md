@@ -34,7 +34,7 @@ Ik ben afgeweken van het originele concept, omdat door privé-omstandigheden het
 _Wat is het verschil qua drukte van elektrisch laden tussen dag en avond in de omgeving Utrecht?_
 
 ### Mijn assumpties bij de onderzoeksvraag
-Ik denk dat het in de avond veel drukker is met elektrisch laden dan in de ochtend, omdat in de avond iedereen thuis is en zijn/haar auto wil opladen. In de ochtend pakt iedereen zijn/haar auto en gaat ermee naar werk.
+Mijn assumptie is dat het 's avonds veel drukker is met elektrisch laden dan 's ochtends, want 's avonds is iedereen thuis en wil zijn / haar auto opladen. 's Morgens neemt iedereen zijn auto mee naar zijn werk.
 
 ## Data
 #### Oplaadpalen.nl
