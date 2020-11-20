@@ -45,7 +45,18 @@ Ik heb hier de mappenstructuur van mijn project. Mijn project begint eigenlijk i
 
 
 ## Interactie 🔥
-<img src="img/interactie.gif" width=800px>
+#### Wat gebeurt er in deze datavisualisatie?
+Je ziet een aantal plots op de kaart. Dit zijn parkeergebieden die laadpalen bevatten.  
 
-## Toekomstvisie code-based
+Je kan door middel van de filter functies kiezen;
+- Of je de data van de ochtend (08:00u) of avond (20:00) wil zien.
+- Of je de beschikbare laadpalen of bezette laadpalen per parkeergebied wil zien.
+
+<img src="img/interactie.gif" width=1200px>
+
+## Toekomstvisie
+#### Code-based
 - Modules: ik zou sowieso mijn code willen opdelen in modules, omdat mijn code daardoor veel overzichtelijker wordt en beter leesbaar en begrijpbaar voor een andere developer.
+
+#### Dataviz
+- Informatie van de parkeergebieden over de laadpalen (aantal beschikbaar en bezet) weergeven in het dashboard.
