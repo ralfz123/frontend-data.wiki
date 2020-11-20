@@ -29,4 +29,3 @@
 ### Bonus
 - [Logboek 📝](https://github.com/ralfz123/frontend-data/wiki/Logboek)
 - [Evaluatie 👨‍🎓](https://github.com/ralfz123/frontend-data/wiki/Evaluatie)
-- [Rubric](https://github.com/ralfz123/frontend-data/wiki/Rubric)
