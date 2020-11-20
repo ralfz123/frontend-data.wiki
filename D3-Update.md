@@ -91,7 +91,7 @@ function dots (dotData) {
 ```
 
 
-2. Op het moment dat ik op een filteroptie klik (in dit geval "Bezet"), dan wordt er een functie ( `updatingMapBusy` )aangeroepen die de data filtert en die data stuurt hij vervolgens naar de functie die het update pattern is, namelijk `function reassignDots(data, color, strokeColor)`.
+2. Op het moment dat ik op een filteroptie klik (in dit geval "Bezet"), dan wordt er een functie (`updatingMapBusy`)aangeroepen die de data filtert en die data stuurt hij vervolgens naar de functie die het update pattern is, namelijk `function reassignDots(data, color, strokeColor)`.
 
 ```javascript
 	d3.select('input#busy') // Filterbutton "Bezet" via DOM
