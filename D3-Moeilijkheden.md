@@ -32,7 +32,7 @@ Omdat ik beschikbare laadpalen **groen** en bezette laadpalen **rood** wilde wee
 		})
 ```
 
-Achteraf heb ik dit niet meer gebruikt, omdat mijn dataviz issues had met het D3 update pattern en classes. Ik heb dit vervolgens opgelost door filteropties aan te maken en steeds wanneer je op zo'n filteroptie (Beschikbaar/Bezet) drukt, dan wordt een filter-functie aangeroepen die de data filtert (op "Beschikbaar" of "Bezet"). Vervolgens roept hij de update functie aan en levert hij de gefilterde data mee _inclusief_ de **kleur** van de gefilterde data (groen = beschikbaar, rood = bezet). [Hier]() kun je zien hoe ik dat gedaan heb en er staat stapsgewijs uitgelegd hoe het werkt.
+Achteraf heb ik dit niet meer gebruikt, omdat mijn dataviz issues had met het D3 update pattern en classes. Ik heb dit vervolgens opgelost door filteropties aan te maken en steeds wanneer je op zo'n filteroptie (Beschikbaar/Bezet) drukt, dan wordt een filter-functie aangeroepen die de data filtert (op "Beschikbaar" of "Bezet"). Vervolgens roept hij de update functie aan en levert hij de gefilterde data mee _inclusief_ de **kleur** van de gefilterde data (groen = beschikbaar, rood = bezet). [Hier](https://github.com/ralfz123/frontend-data/wiki/D3-Update#update-pattern-in-mijn-dataviz) kun je zien hoe ik dat gedaan heb en er staat stapsgewijs uitgelegd hoe het werkt.
 
 ## Filteren op Overdag en Avond
 Ik vond het onwijs lastig om het probleem op te lossen dat als ik na het kiezen van een periode van een dag (overdag/avond) een status (beschikbaar/bezet) koos en daarna een andere periode van een dag koos, dat mijn update pattern dan niet optimaal werkte. 
