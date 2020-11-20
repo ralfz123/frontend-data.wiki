@@ -49,8 +49,8 @@ Ik heb hier de mappenstructuur van mijn project. Mijn project begint eigenlijk i
 Je ziet een aantal plots op de kaart. Dit zijn parkeergebieden die laadpalen bevatten.  
 
 Je kan door middel van de filter functies kiezen;
-- Of je de data van de ochtend (08:00u) of avond (20:00) wil zien.
-- Of je de beschikbare laadpalen of bezette laadpalen per parkeergebied wil zien.
+- Moment van de dag - de data van de ochtend (08:00u) of avond (20:00).
+- Status laadpalen - de beschikbare laadpalen of bezette laadpalen per parkeergebied.
 
 <img src="img/interactie.gif" width=1200px>
 
