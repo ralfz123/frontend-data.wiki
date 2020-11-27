@@ -31,11 +31,11 @@ Ik ben begonnen met het implementeren van een bestaande map projection voor mijn
 
 ***
 ##### 10/11/2020
-Vandaag had ik een erg slechte concentratie en motivatie. Ik vond het moeilijk om mijn aandacht erbij te houden na het lange college van Laurens vanochtend. Ik heb wel stukje codes geschreven en mijn wiki geupdated, maar daar houdt het ook bij op.
+Vandaag had ik een erg slechte concentratie en motivatie. Ik vond het moeilijk om mijn aandacht erbij te houden na het lange college van Laurens vanochtend. Ik heb wel stukje codes geschreven en mijn wiki geüpdated, maar daar houdt het ook bij op. Volgende keer moet ik gewoon beter plannen en meer me rust pakken. Ook omdat ik in een privésituatie zit waar het nog niet echt helemaal gaat zoals ik zou willen. Ik ben er ook achter gekomen dat ik meer tijd voor mezelf moet nemen.
 
 ***
 ##### 11/11/2020
-Ik heb een deel van de code gefixt met behulp van Gijs Laarsman. Daardoor is m'n code een stuk cleaner en snap ik ook wat ik doe. Verder heb ik mijn wiki nog geupdate, want dat was echt nodig omdat er nog veel ontbrak
+Ik heb een deel van de code gefixt met behulp van Gijs Laarsman. Daardoor is m'n code een stuk cleaner en snap ik ook wat ik doe. Verder heb ik mijn wiki nog geupdate, want dat was echt nodig omdat er nog veel ontbrak. Volgende keer moet ik gewoon beter plannen en meer me rust pakken. Ook omdat ik in een privésituatie zit waar het nog niet echt helemaal gaat zoals ik zou willen. Ik ben er ook achter gekomen dat ik meer tijd voor mezelf moet nemen.
 
 ***
 ##### 12/11/2020
@@ -43,4 +43,4 @@ Vandaag begonnen we met een peerreview. Ik deed dat met Sam Landsdaal. Dat heeft
 
 ***
 ##### 13/11/2020
-Helaas wijkt mijn concept iets af van het originele, maar het werkt wel zoals ik wil en dat ik het kan uitleggen. Ik wil eigenlijk ook nog de dataplots (`lng`, `lat`) plotten met de interactieknoppen 'Overdag' en ''s Avonds'. Het is me gelukt om met D3 te plotten, alleen moet ik op zoek gaan naar data over heel Nederland ipv alleen over Utrecht.
+Helaas wijkt mijn concept iets af van het originele, maar het werkt wel zoals ik wil en dat ik het kan uitleggen. Ik wil eigenlijk ook nog de dataplots (`lng`, `lat`) plotten met de interactieknoppen 'Overdag' en ''s Avonds'. Het is me gelukt om met D3 te plotten, alleen moet ik op zoek gaan naar data over heel Nederland ipv alleen over Utrecht. Volgende keer moet ik gewoon beter plannen en meer me rust pakken. Ook omdat ik in een privésituatie zit waar het nog niet echt helemaal gaat zoals ik zou willen. Ik ben er ook achter gekomen dat ik meer tijd voor mezelf moet nemen.
