@@ -22,10 +22,7 @@ Hier roep ik in de eerste functie `filterData` de functie `dots` aan en geef ik 
 2. Dan ziet de functie dat de aanroeping een parameter bevat - `combinedData[0]`
 3. De functie met als parameter `dotData` gaat aan de slag met de content die in de parameter `combinedData[0]` zit. Hij gaat hiermee verder als `dotData`.
 
-***
+### D3 code
+Hoewel ik nog nooit met D3 had gewerkt, vond ik het best moeilijk om er gelijk zo diep op in te gaan. Eerst hield dat mij tegen, omdat ik het best pittig vond. Naarmate ik meer de video's van Curran bekeek, werd het allemaal wat meer duidelijk. Ook ben ik veel meer gaan oefenen op VizHub met D3 code om datavisualisaties te maken. Dat heeft erg geholpen.
 
-- Hoe vond ik het gaan?
-- Hoe heb ik het ervaren?
-- Wat ging goed?
-- Wat ging slecht?
-- Wat kan ik de volgende keer beter doen?
+Uiteindelijk snap ik nu wat het principe en de kracht van D3 is. Ik vond het ook echt leuk om, achteraf, mijn datavisualisatie te zien werken. Het heeft mij een hoop uren en energie gekost, maar met een werkend eindresultaat als dat geeft dat voor mij een voldaan gevoel.
