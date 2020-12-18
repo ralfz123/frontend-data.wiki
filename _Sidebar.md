@@ -1,5 +1,5 @@
 ## Functional Programming 
-- [Intro](https://github.com/ralfz123/frontend-data/wiki/intro-fp)
+- [Intro](https://github.com/ralfz123/frontend-data/wiki/intro)
 
 ### Project
 - [Debriefing 📄](https://github.com/ralfz123/frontend-data/wiki/Debriefing)
