@@ -10,7 +10,7 @@
 ### Documentatie
 - [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F)
 - [Functional Patterns 🔢](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
-- [Moeilijkheden ??? 🥴]()
+<!-- - [Moeilijkheden ??? 🥴]() -->
 
 
 ### Bonus
