@@ -110,7 +110,8 @@ console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
 ### Stap 2 - Incorrecte namen vervangen met `null`
-Ik
+Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrect antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
+
 
 ###### Code
 ```javascript
@@ -131,6 +132,34 @@ let checkedNames = allNames.map(function (name) {
 });
 console.log('(2) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
 ```
+
+
+
+Ik kan er ook voor kiezen om deze incorrect antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Hier laat ik zien hoe dat dan eruit ziet:
+
+###### Code
+```javascript
+// Filters out a list of incorrect answers
+let filteredNames = allNames.filter(function (name) {
+	return (
+		name != '-' &&
+		name != '/' &&
+		name != '' &&
+		name != 'geen' &&
+		name != 'nvt' &&
+		name.indexOf(' ') < 1 // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
+	); 
+});
+console.log('Namenlijst gefilterd (zonder incorrecte antwoorden)', filteredNames); // List of FILTERED names
+```
+
+###### Output
+<img src="img/filter-method.png" width="1000px">
+
+<!-- Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn. -->
+
+<!-- Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'. -->
+
 
 ### Stap 3 - Eerste letter vervangen door een hoofdletter
 tekst
