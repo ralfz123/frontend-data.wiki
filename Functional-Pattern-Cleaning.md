@@ -42,7 +42,8 @@ console.log("Grootte van de slaapkamer is:", lijstAntwoorden);
 ```
 #### Output:
 
-<img src="img/FP-grootteSlaapkamer.png" alt="" width=1000px>
+<img src="img/FP-grootteSlaapkamer-light.png" alt="" width=1000px>
+<img src="img/grootteSlaapkamer.png" alt="" width=1000px>
 
 
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
@@ -63,26 +64,6 @@ Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke con
 
 ## Filter 
 
-### Before:
-
-<img src="img/FP-alleNamen-before.png" width="1000px">
-
-Ik ben nu bezig met het filteren van alle namen op correcte invoer. Daarmee wil ik zeggen dat alle namen die zijn ingevoerd correct zijn en alle andere antwoorden incorrect. Incorrecte antwoorden luiden als: ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn.
-Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'.
-
-```javascript
-// Filter 'naamAnderGeslacht' in 1 new filtered Array (without incorrect answers)
-let anderGeslachtNaam = 'naamAnderGeslacht';
-let allNames = myData.map((name) => name[anderGeslachtNaam]); // Makes new Array, of all names
-console.log('Alle namen zijn', allNames); // List of ALL names
-
-// This function gives a filtered list of names 
-let filteredNames = allNames.filter(function (name) {
-	return name != '-' && name != '/' && name != '' && name != 'geen' && name != 'nvt' && name.indexOf(' ') < 1; // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
-});
-console.log('Gefilterde namen zijn', filteredNames); // List of FILTERED names
-```
-
 En dan zie ik ook antwoorden die meer dan 1 woord bevatten. Dit zijn de antwoorden die luiden als `"Weet ik niet"`, `"Geen idee"` etc. Dit zijn dus incorrecte antwoorden, want de vraag is welke naam zou je hebben als je van het andere geslacht zou zijn. Dan wordt er een antwoord verwacht die bestaat uit 1 woord (de naam). Op het moment dat er meerdere woorden gebruikt zijn, zal dit dus geen correct antwoord zijn en daarom wil ik deze antwoorden eruit hebben.
 
 Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker uit. Toen heb ik [Chelsea](https://github.com/chelseadoeleman) gevraagd om mij te helpen en zij kwam met het idee om Regex te gebruiken. Ik was hier totaal niet bekend mee en heb hier onderzoek naar gedaan, maar het is me niet gelukt om Regex toe te passen, omdat ik een snellere en makkelijkere code vond:
@@ -90,10 +71,7 @@ Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker
 ```javascript
 name.indexOf(' ') < 1
 ```
-Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
-
-#### Output:
-<img src="img/FP-alleNamen-after.png" width="1000px">
+Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uit.
 
 
 ## Complex Cleaning Patroon
@@ -110,9 +88,9 @@ console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
 ###### Output
-<img src="img/step1.png" width="500px">
+<img src="img/CCP-step1.png" width="1000px">
 
-### Stap 2 - Incorrecte namen vervangen met `null`
+### Stap 2A - Incorrecte namen vervangen met `null`
 Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrect antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
 
 
@@ -138,7 +116,9 @@ console.log('(2A) Gecorrigeerde namenlijst', checkedNames); // List of ALL names
 ```
 
 ###### Output
-<img src="img/step2a.png" width="500px">
+<img src="img/CCP-step2a.png" width="1000px">
+
+### Stap 2B - Incorrecte namen eruit filteren | `filter()`
 
 Ik kan er ook voor kiezen om deze incorrect antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Hier laat ik zien hoe dat dan eruit ziet:
 
@@ -159,7 +139,7 @@ console.log('(2B) Namenlijst gefilterd (zonder incorrecte antwoorden)', filtered
 ```
 
 ###### Output
-<img src="img/step2b.png" width="500px">
+<img src="img/CCP-step2b.png" width="1000px">
 
 <!-- Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn. -->
 
@@ -167,7 +147,7 @@ console.log('(2B) Namenlijst gefilterd (zonder incorrecte antwoorden)', filtered
 
 
 ### Stap 3 - Eerste letter vervangen door een hoofdletter
-Namen horen altijd geschreven te worden met als eerste letter een hoofdletter. Voor dit principe heb ik een herbruikbare functie geschreven die hiervoor zorgt
+Namen horen altijd geschreven te worden met als eerste letter een hoofdletter. Voor dit principe heb ik een herbruikbare functie geschreven die hiervoor zorgt.
 
 ###### Code
 ```javascript
@@ -178,7 +158,9 @@ let capitalizeNames = checkedNames.map(function (name) {
 console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
 ```
 ###### Output
-<img src="img/step3.png" width="500px">
+<img src="img/CCP-step3.png" width="1000px">
+
+De lijst hierboven geeft een duidelijke, mooie en schone weergave van de namenlijst :white_check_mark:
 
 # RDW data
 ## Dataset filteren
@@ -202,7 +184,7 @@ Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd
 ```
 ###### Code
 ```javascript
-function filteredDataset(dataDay, dataEve) {
+function filteredDataset(dataDay) {
 	const cleanDataDay = dataDay.data.map((element) => {
 		const object = {};
 		object.point = element.point;
