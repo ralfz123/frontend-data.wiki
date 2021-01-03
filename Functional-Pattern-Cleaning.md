@@ -109,6 +109,9 @@ let allNames = myData.map((name) => name[anderGeslachtNaam]); // Makes new Array
 console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
+###### Output
+<img src="img/filter-method.png" width="1000px">
+
 ### Stap 2 - Incorrecte namen vervangen met `null`
 Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrect antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
 
@@ -130,10 +133,12 @@ let checkedNames = allNames.map(function (name) {
 		? null
 		: name;
 });
-console.log('(2) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
+console.log('(2A) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
+
 ```
 
-
+###### Output
+<img src="img/filter-method.png" width="1000px">
 
 Ik kan er ook voor kiezen om deze incorrect antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Hier laat ik zien hoe dat dan eruit ziet:
 
@@ -150,7 +155,7 @@ let filteredNames = allNames.filter(function (name) {
 		name.indexOf(' ') < 1 // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
 	); 
 });
-console.log('Namenlijst gefilterd (zonder incorrecte antwoorden)', filteredNames); // List of FILTERED names
+console.log('(2B) Namenlijst gefilterd (zonder incorrecte antwoorden)', filteredNames); // List of FILTERED names
 ```
 
 ###### Output
@@ -162,7 +167,7 @@ console.log('Namenlijst gefilterd (zonder incorrecte antwoorden)', filteredNames
 
 
 ### Stap 3 - Eerste letter vervangen door een hoofdletter
-tekst
+Namen horen altijd geschreven te worden met als eerste letter een hoofdletter. Voor dit principe heb ik een herbruikbare functie geschreven die hiervoor zorgt
 
 ###### Code
 ```javascript
@@ -172,6 +177,8 @@ let capitalizeNames = checkedNames.map(function (name) {
 
 console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
 ```
+###### Output
+<img src="img/filter-method.png" width="1000px">
 
 # RDW data
 ## Dataset filteren
