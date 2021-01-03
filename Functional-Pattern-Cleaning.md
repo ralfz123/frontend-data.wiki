@@ -138,7 +138,8 @@ let capitalizeNames = checkedNames.map(function (name) {
 console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
 ```
 
-## RDW data - Dataset filteren
+# RDW data
+## Dataset filteren
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
 
 ### Dataset vòòr het filteren
