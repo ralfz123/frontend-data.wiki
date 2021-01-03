@@ -160,6 +160,8 @@ console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL na
 
 De lijst hierboven geeft een duidelijke, mooie en schone weergave van de namenlijst :white_check_mark:
 
+Alle stappen die hierboven beschreven zijn, staan onder elkaar in het script.js bestand.
+
 # RDW data
 ## Dataset filteren
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
