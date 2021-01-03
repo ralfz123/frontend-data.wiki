@@ -110,18 +110,24 @@ console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
 ### Stap 2 - Incorrecte namen vervangen met `null`
-tekst
+Ik
 
 ###### Code
 ```javascript
 let checkedNames = allNames.map(function (name) {
-	return name == '-' ? null :
-		   name == '/' ? null :
-		   name == '' ? null :
-		   name == 'geen' ? null :
-		   name == 'nvt' ? null :
-		   name.indexOf(' ') > 0 ? null :
-		   name;
+	return name == '-'
+		? null
+		: name == '/'
+		? null
+		: name == ''
+		? null
+		: name == 'geen'
+		? null
+		: name == 'nvt'
+		? null
+		: name.indexOf(' ') > 0
+		? null
+		: name;
 });
 console.log('(2) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
 ```
