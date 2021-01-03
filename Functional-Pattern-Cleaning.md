@@ -1,4 +1,4 @@
-## Survey Data
+# Survey Data
 Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren van de Survey data van DV-2, omdat het een hele tijd geleden is dat ik heb gewerkt met JSON bestanden. Na veel onderzoek op internet gedaan te hebben en nagevraagd te hebben bij mijn medestudenten, ben ik er gelukkig wel uitgekomen. 
 
 Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kijken wat voor data ik voor ogen heb. Daarna wil ik een keuze maken welke data ik ga gebruiken. Dan zal ik hier een plan voor schrijven en uitwerken.
@@ -10,7 +10,7 @@ Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het 
 
 Er zijn 2 manieren om een nieuw array te maken. 
 
-#### Methode 1 - Handmatige map
+### Methode 1 - Handmatige map
 
 Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stap duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
 
@@ -27,7 +27,7 @@ function getAnswersForQuestion(answers, question) {
    return answersForQuestion //aray from answers for a specific question
 }
 ```
-#### Methode 2 - `map()`
+### Methode 2 - `map()`
 
 Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map` methode. Deze code is een stuk eenvoudiger te schrijven en functioneert eigenlijk hetzelfde als manier 1. 
 
@@ -47,7 +47,7 @@ console.log("Grootte van de slaapkamer is:", lijstAntwoorden);
 
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
 
-#### Methode 3 - `map()` zonder `function()`
+### Methode 3 - `map()` zonder `function()`
 
 Een derde manier om `map` te gebruiken is om het _zonder_ functie te schrijven. Dan kan je een variabele aanmaken en daarin `map` gebruiken. Dit heeft precies dezelfde uitkomst als wanneer je map in een functie gebruikt. Vervolgens `console.log` je deze variabele en komt de data in de console in je browser terecht:
 
@@ -63,7 +63,7 @@ Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke con
 
 ## Filter 
 
-#### Before:
+### Before:
 
 <img src="img/FP-alleNamen-before.png" width="1000px">
 
@@ -96,10 +96,10 @@ Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 wit
 <img src="img/FP-alleNamen-after.png" width="1000px">
 
 
-### Complex Cleaning Patroon
+## Complex Cleaning Patroon
 Ik heb een complex cleaning patroon geschreven die de waardes van de kolom `naamAnderGeslacht` opschoont. Het gaat hier om namen.
 
-#### Stap 1 - Een nieuw array maken
+### Stap 1 - Een nieuw array maken
 Om een kolom van een dataset op te schonen, heb ik een array nodig met de waardes van die kolom erin. Dat doe ik met de `map()` methode.
 
 ###### Code
@@ -109,7 +109,7 @@ let allNames = myData.map((name) => name[anderGeslachtNaam]); // Makes new Array
 console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
-#### Stap 2 - Incorrecte namen vervangen met `null`
+### Stap 2 - Incorrecte namen vervangen met `null`
 tekst
 
 ###### Code
@@ -126,7 +126,7 @@ let checkedNames = allNames.map(function (name) {
 console.log('(2) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
 ```
 
-#### Stap 3 - Eerste letter vervangen door een hoofdletter
+### Stap 3 - Eerste letter vervangen door een hoofdletter
 tekst
 
 ###### Code
@@ -138,7 +138,7 @@ let capitalizeNames = checkedNames.map(function (name) {
 console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
 ```
 
-# RDW data - Dataset filteren
+## RDW data - Dataset filteren
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
 
 ### Dataset vòòr het filteren
