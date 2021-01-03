@@ -8,7 +8,11 @@ Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kij
 ## Een nieuw array maken (3 methodes)
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data.
 
-Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stap duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
+Er zijn 2 manieren om een nieuw array te maken. 
+
+#### Methode 1 - Handmatige map
+
+Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stap duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
 
 ```javascript
 
@@ -23,7 +27,7 @@ function getAnswersForQuestion(answers, question) {
    return answersForQuestion //aray from answers for a specific question
 }
 ```
-
+#### Methode 2 - `map()`
 
 Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map` methode. Deze code is een stuk eenvoudiger te schrijven en functioneert eigenlijk hetzelfde als manier 1. 
 
@@ -43,6 +47,7 @@ console.log("Grootte van de slaapkamer is:", lijstAntwoorden);
 
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
 
+#### Methode 3 - `map()` zonder `function()`
 
 Een derde manier om `map` te gebruiken is om het _zonder_ functie te schrijven. Dan kan je een variabele aanmaken en daarin `map` gebruiken. Dit heeft precies dezelfde uitkomst als wanneer je map in een functie gebruikt. Vervolgens `console.log` je deze variabele en komt de data in de console in je browser terecht:
 
