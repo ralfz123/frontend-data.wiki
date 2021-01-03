@@ -5,8 +5,6 @@ Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kij
 
 <!--Tip: https://github.com/ManoukK/functional-programming/wiki/Data-opschonen-->
 
-Het is me helaas alleen gelukt om 1 kolom op te schonen van de surveydata, omdat er andere aspecten van het project ook even goed aandacht nodig hadden en wegens privé redenen.
-
 ## `.map()`
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data. Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stapje duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
 
