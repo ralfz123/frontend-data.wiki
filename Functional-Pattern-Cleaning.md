@@ -42,7 +42,6 @@ console.log("Grootte van de slaapkamer is:", lijstAntwoorden);
 ```
 #### Output:
 
-<img src="img/FP-grootteSlaapkamer-light.png" alt="" width=1000px>
 <img src="img/grootteSlaapkamer.png" alt="" width=1000px>
 
 
@@ -72,8 +71,10 @@ name.indexOf(' ') < 1
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uit.
 -->
 
-## Complex Cleaning Patroon :nerd_face:
+## Complex Cleaning Patroon
 Ik heb een complex cleaning patroon geschreven die de waardes van de kolom `naamAnderGeslacht` opschoont. Het gaat hier om namen.
+
+Alle code-stappen zijn in [script.js](https://github.com/ralfz123/functional-programming/blob/main/script.js#L14-L61) ([functional-programming repository](https://github.com/ralfz123/functional-programming)) te vinden.
 
 ### Stap 1 - Een nieuw array maken
 Om een kolom van een dataset op te schonen, heb ik een array nodig met de waardes van die kolom erin. Dat doe ik met de `map()` methode.
@@ -159,8 +160,6 @@ console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL na
 <img src="img/CCP-step3.png" width="1000px">
 
 De lijst hierboven geeft een duidelijke, mooie en schone weergave van de namenlijst :white_check_mark:
-
-Alle stappen die hierboven beschreven zijn, staan onder elkaar in het script.js bestand.
 
 # RDW data
 ## Dataset filteren
