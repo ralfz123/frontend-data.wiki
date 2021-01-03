@@ -8,7 +8,7 @@ Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kij
 ## Een nieuw array maken (3 methodes)
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data.
 
-Er zijn 2 manieren om een nieuw array te maken. 
+Er zijn 3 methodes om een nieuw array te maken:
 
 ### Methode 1 - Handmatige map
 
