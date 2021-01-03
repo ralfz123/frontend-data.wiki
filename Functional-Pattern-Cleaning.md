@@ -110,7 +110,7 @@ console.log('(1) Namenlijst', allNames); // List of ALL names
 ```
 
 ###### Output
-<img src="img/filter-method.png" width="1000px">
+<img src="img/step1.png" width="500px">
 
 ### Stap 2 - Incorrecte namen vervangen met `null`
 Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrect antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
@@ -138,7 +138,7 @@ console.log('(2A) Gecorrigeerde namenlijst', checkedNames); // List of ALL names
 ```
 
 ###### Output
-<img src="img/filter-method.png" width="1000px">
+<img src="img/step2a.png" width="500px">
 
 Ik kan er ook voor kiezen om deze incorrect antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Hier laat ik zien hoe dat dan eruit ziet:
 
@@ -159,7 +159,7 @@ console.log('(2B) Namenlijst gefilterd (zonder incorrecte antwoorden)', filtered
 ```
 
 ###### Output
-<img src="img/filter-method.png" width="1000px">
+<img src="img/step2b.png" width="500px">
 
 <!-- Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn. -->
 
@@ -178,7 +178,7 @@ let capitalizeNames = checkedNames.map(function (name) {
 console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
 ```
 ###### Output
-<img src="img/filter-method.png" width="1000px">
+<img src="img/step3.png" width="500px">
 
 # RDW data
 ## Dataset filteren
