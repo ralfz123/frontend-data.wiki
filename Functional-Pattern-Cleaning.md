@@ -60,11 +60,9 @@ const uniqueAnswers = myData.map(answer => answer[kolomNaam])
 console.log("Unique answers are:", uniqueAnswers)
 ```
 #### Proces
-Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke context.
+Ik snap nu veel beter hoe `map()` werkt en hoe je het kunt toepassen en in welke context. Ik zou dit heel goed kunnen gebruiken bij de dataset die bij mijn eigen concept horen. 
 
-## Filter 
-
-En dan zie ik ook antwoorden die meer dan 1 woord bevatten. Dit zijn de antwoorden die luiden als `"Weet ik niet"`, `"Geen idee"` etc. Dit zijn dus incorrecte antwoorden, want de vraag is welke naam zou je hebben als je van het andere geslacht zou zijn. Dan wordt er een antwoord verwacht die bestaat uit 1 woord (de naam). Op het moment dat er meerdere woorden gebruikt zijn, zal dit dus geen correct antwoord zijn en daarom wil ik deze antwoorden eruit hebben.
+<!-- En dan zie ik ook antwoorden die meer dan 1 woord bevatten. Dit zijn de antwoorden die luiden als `"Weet ik niet"`, `"Geen idee"` etc. Dit zijn dus incorrecte antwoorden, want de vraag is welke naam zou je hebben als je van het andere geslacht zou zijn. Dan wordt er een antwoord verwacht die bestaat uit 1 woord (de naam). Op het moment dat er meerdere woorden gebruikt zijn, zal dit dus geen correct antwoord zijn en daarom wil ik deze antwoorden eruit hebben.
 
 Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker uit. Toen heb ik [Chelsea](https://github.com/chelseadoeleman) gevraagd om mij te helpen en zij kwam met het idee om Regex te gebruiken. Ik was hier totaal niet bekend mee en heb hier onderzoek naar gedaan, maar het is me niet gelukt om Regex toe te passen, omdat ik een snellere en makkelijkere code vond:
 
@@ -72,9 +70,9 @@ Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker
 name.indexOf(' ') < 1
 ```
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uit.
+-->
 
-
-## Complex Cleaning Patroon
+## Complex Cleaning Patroon :nerd_face:
 Ik heb een complex cleaning patroon geschreven die de waardes van de kolom `naamAnderGeslacht` opschoont. Het gaat hier om namen.
 
 ### Stap 1 - Een nieuw array maken
@@ -91,7 +89,7 @@ console.log('(1) Namenlijst', allNames); // List of ALL names
 <img src="img/CCP-step1.png" width="1000px">
 
 ### Stap 2A - Incorrecte namen vervangen met `null`
-Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrect antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
+Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Hoewel dit incorrecte antwoorden zijn, wil ik ze alsnog in de dataset laten staan, omdat het wel een antwoord is. Daarom vervang ik dit antwoord met `null`.
 
 
 ###### Code
@@ -120,7 +118,7 @@ console.log('(2A) Gecorrigeerde namenlijst', checkedNames); // List of ALL names
 
 ### Stap 2B - Incorrecte namen eruit filteren | `filter()`
 
-Ik kan er ook voor kiezen om deze incorrect antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Hier laat ik zien hoe dat dan eruit ziet:
+Ik kan er ook voor kiezen om deze incorrecte antwoorden eruit te filteren. Dat doe ik met behulp van `filter()`. Dit kun je doen op het moment dat je echt alleen de voornamen nodig hebt.
 
 ###### Code
 ```javascript
