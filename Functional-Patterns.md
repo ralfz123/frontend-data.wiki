@@ -4,7 +4,6 @@ Deze patterns zijn erg handig om data mee op te schonen en te filteren. Ze kunne
 
 ### 👉 [Cleaning](https://github.com/ralfz123/frontend-data/wiki/Clean-&-Filter-data) van data toegepast gebruikt.
 
-### 👉 [Transformeren](https://github.com/ralfz123/frontend-data/wiki/Clean-&-Filter-data#transform-data) van data toegepast.
-[nieuwe transform](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren)
+### 👉 [Transformeren](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren) van data toegepast.
 
 ### 👉 [Verzamelen](https://github.com/ralfz123/frontend-data/wiki/Verzamelen-data) van data uitgelegd.
