@@ -2,7 +2,7 @@
 Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren van de Survey data van DV-2, omdat het een hele tijd geleden is dat ik heb gewerkt met JSON bestanden. Na veel onderzoek op internet gedaan te hebben en nagevraagd te hebben bij mijn medestudenten, ben ik er gelukkig wel uitgekomen. 
 
 Op deze pagina vind je:
-- [Een nieuw array maken](#Een-nieuw-array-maken)
+- [Een nieuw array maken](#Een-nieuw-array-maken-3-methodes)
 
 - [Complex Cleaning Patroon](#Complex-Cleaning-Patroon)
 
