@@ -95,7 +95,50 @@ Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 wit
 #### Output:
 <img src="img/FP-alleNamen-after.png" width="1000px">
 
-# Concept - Dataset filteren
+
+### Complex Cleaning Patroon
+Ik heb een complex cleaning patroon geschreven die de waardes van de kolom `naamAnderGeslacht` opschoont. Het gaat hier om namen.
+
+#### Stap 1 - Een nieuw array maken
+Om een kolom van een dataset op te schonen, heb ik een array nodig met de waardes van die kolom erin. Dat doe ik met de `map()` methode.
+
+###### Code
+```javascript
+let anderGeslachtNaam = 'naamAnderGeslacht';
+let allNames = myData.map((name) => name[anderGeslachtNaam]); // Makes new Array of all names
+console.log('(1) Namenlijst', allNames); // List of ALL names
+```
+
+#### Stap 2 - Incorrecte namen vervangen met `null`
+tekst
+
+###### Code
+```javascript
+let checkedNames = allNames.map(function (name) {
+	return name == '-' ? null :
+		   name == '/' ? null :
+		   name == '' ? null :
+		   name == 'geen' ? null :
+		   name == 'nvt' ? null :
+		   name.indexOf(' ') > 0 ? null :
+		   name;
+});
+console.log('(2) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
+```
+
+#### Stap 3 - Eerste letter vervangen door een hoofdletter
+tekst
+
+###### Code
+```javascript
+let capitalizeNames = checkedNames.map(function (name) {
+	return name != null ? name.charAt(0).toUpperCase() + name.slice(1) : name;
+})
+
+console.log('(3) Namenlijst met hoofdletter', capitalizeNames) // List of ALL names, with uppercased first letter
+```
+
+# RDW data - Dataset filteren
 Bij de data die ik gebruikte voor mijn eigen concept, was het nodig dat het werd gefilterd. Dit versta ik onder cleaning van data, want ik haal de overige datavariabelen weg en ik maak een nieuw array aan met de data die ik nodig heb. Hiervoor heb ik `.map()` gebruikt, omdat ik dat de mooiste en meest begrijpbare manier vond. Er zullen vast ook andere methoden zijn om dit mooier en misschien wel beter te doen, maar dit is een methode die past bij mijn niveau.
 
 ### Dataset vòòr het filteren
