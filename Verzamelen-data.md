@@ -1,5 +1,5 @@
 ### Receive data (fetch)
-Allereerst om data van de API te 'fetchen', wil ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van synchronous programming.
+Allereerst om data van een API te 'fetchen', kan ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van _asynchronous programming_.
 
 ###### Code
 
