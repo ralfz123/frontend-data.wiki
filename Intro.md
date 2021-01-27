@@ -1,4 +1,6 @@
 Welkom op mijn Functional Programming Wiki! 👋
+_Note: Zie [hier]() mijn herkansing/aanvulling op dit vak._
+
 <p align="center">
 <img src="img/fp-meme.jpg" alt="d" width="300px" ">
 </p>
