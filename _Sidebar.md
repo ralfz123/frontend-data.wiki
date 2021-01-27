@@ -9,7 +9,7 @@
 - [Klein kijkje in proces concept 🔄](https://github.com/ralfz123/frontend-data/wiki/Concept-proces)
 
 ### Documentatie
-- [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F)
+- [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming)
 - [Functional Patterns 🔢](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
 
 ### Bonus
