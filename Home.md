@@ -1,4 +1,4 @@
-_Note: Zie [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-Frontend-Data#herkansing-rocket) mijn herkansing/aanvulling op dit vak._
+**_Note**: Zie [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-Frontend-Data#herkansing-) mijn herkansing/aanvulling op dit vak._
 
 ***
 
