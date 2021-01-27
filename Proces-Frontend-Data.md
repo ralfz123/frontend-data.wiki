@@ -1,4 +1,3 @@
-##### Frontend Data
 # Wat heb ik geleerd?
 Ondanks ik een niet normale periode achter de rug heb en mij nog steeds in bevind, heb ik toch echt wel veel geleerd tijdens dit vak. Ik ben veel gevallen en heb dan ook zowat heel het internet afgezocht om de antwoorden op mijn vragen te vinden. Internet was mijn beste vriend, maar ook mijn tech-medestudenten om zeker niet te vergeten. Ik heb echt goede hulp gehad van mijn tech-medestudenten. Ze lieten mij nadenken en zoeken naar oplossingen. Als ik er echt niet uit kwam, hielpen ze mij. Echter ben ik wel telkens op een niveau gebleven  dat voor mij begrijpbaar en helder is. Tuurlijk heb ik nieuwe dingen geleerd, maar als er methodes waren die mij boven de pet gingen, heb ik dat niet toegepast (het gaat hier _niet_ om de verplichte onderdelen).
 
