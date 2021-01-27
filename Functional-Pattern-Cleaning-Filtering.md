@@ -1,3 +1,10 @@
+## Inhoud
+- 👉 [Cleaning/Fitering](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning-Filtering) van data 👈
+
+- [Transformeren](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren) van data
+
+- [Verzamelen](https://github.com/ralfz123/frontend-data/wiki/Verzamelen-data) van data
+***
 # Survey Data
 Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren van de Survey data van DV-2, omdat het een hele tijd geleden is dat ik heb gewerkt met JSON bestanden. Na veel onderzoek op internet gedaan te hebben en nagevraagd te hebben bij mijn medestudenten, ben ik er gelukkig wel uitgekomen. 
 
@@ -80,7 +87,7 @@ Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 wit
 ## Complex Cleaning Patroon
 Ik heb een complex cleaning patroon geschreven die de waardes van de kolom `naamAnderGeslacht` opschoont. Het gaat hier om namen.
 
-Alle code-stappen zijn in [script.js](https://github.com/ralfz123/functional-programming/blob/main/script.js#L14-L61) ([functional-programming repository](https://github.com/ralfz123/functional-programming)) te vinden.
+Alle code-stappen zijn in [script.js](https://github.com/ralfz123/functional-programming/blob/main/script.js#L14-L58) ([functional-programming repository](https://github.com/ralfz123/functional-programming)) te vinden.
 
 ### Stap 1 - Een nieuw array maken
 Om een kolom van een dataset op te schonen, heb ik een array nodig met de waardes van die kolom erin. Dat doe ik met de `map()` methode.

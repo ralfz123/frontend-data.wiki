@@ -1,3 +1,11 @@
+## Inhoud
+- [Cleaning/Fitering](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning-Filtering) van data
+
+- [Transformeren](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren) van data
+
+-  👉 [Verzamelen](https://github.com/ralfz123/frontend-data/wiki/Verzamelen-data) van data 👈
+***
+
 ### Receive data (fetch)
 Allereerst om data van een API te 'fetchen', kan ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van _asynchronous programming_.
 

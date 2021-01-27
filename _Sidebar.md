@@ -26,6 +26,7 @@
   - [Map Projection 🗺](https://github.com/ralfz123/frontend-data/wiki/D3-Map-Projection)
   - [Update pattern 🔢](https://github.com/ralfz123/frontend-data/wiki/D3-Update)
   - [Moeilijkheden 🥴](https://github.com/ralfz123/frontend-data/wiki/D3-Moeilijkheden)
+- [UI Proces 🎨](https://github.com/ralfz123/frontend-data/wiki/Proces-UI)
 
 ### Bonus
 - [Proces FD 👨‍🎓](https://github.com/ralfz123/frontend-data/wiki/Proces-Frontend-Data)

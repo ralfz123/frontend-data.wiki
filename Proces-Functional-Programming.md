@@ -5,22 +5,40 @@ Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kr
 * Code te refactoren en helder na te gaan wat nou echt essentieel is om een goed **complex cleaning patroon** te schrijven.
 
 ## Herkansing 🚀
+
+De feedback van Laurens tijdens het eerste beoordelingsmoment was:
+_Hoofdvraag nog wel een tikkie algemeen lijkt me, het is bijna eent trivia vraag, je onderzoeksvraag in je readme is iets anders dan in je wiki staat toch? je moet denk ik nog meer experimenteren met de uitwerking van je concept (schetsen, exploraties doen van visualisatie types) , onderzoek naar functional programming kan nog wel wat uitggebreider, ik mis wat meer 'overkopelende' principes zoals pure en impure functies etc. ik zie nog niet heel veel code in je repo, dus moeilijk om te checken waar je echt FP principes hebt toegepast._
+
+_Goed opgeschreven welke dataset je gaat gebruiken en wat de datapunten betekenen._ 
+
+
 lorem ipsum...
 
 ...namelijk;
 
-- [x] Complex Cleaning pattern
-
+### ✅ Complex Cleaning Patroon
+Ik heb een Complex Cleaning Patroon geschreven die in een paar stappen een aantal cleaning-onderdelen doorgaat. Deze stappen zijn functies die de volgende functie weer aanroept, een zogenoemde _function chain_. Dit heb ik gemaakt, omdat dit onderdeel miste bij het eerste beoordelingmoment. Het was aan het begin vooral even zoeken wat dit patroon precies moest doen. Maar toen ik een doel voor mezelf stelde, ging ik dat uitschrijven in code comments en van boven naar beneden dat uitwerken met code. Uiteindelijk is het gelukt en heb ik er ook best wel veel van geleerd. Van vieze, smerige data kan je met behulp van het Complex Cleaning Patroon hele schone en heldere data maken. Het Complex Cleaning Patroon is [hier](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning#Complex-Cleaning-Patroon) gedocumenteerd.
 <br/>
 
-- [x] Concept toendertijd helemaal aangepast (staat beschreven in deze wiki)
-
+### ✅ Concept
+Bij het eerste beoordelingsmoment waren we net pas begonnen met het bedenken van concepten. Ik had toen mijn proces van het concept nog helemaal niet goed gedocumenteerd. Hier kreeg ik ook feedback op dat het niet duidelijk was wat mijn concept was en hoe ik erop ben gekomen. Naarmate het vak vorderde, heb ik het proces van het concept helemaal gedocumenteerd en in verschillende onderdelen. Dit is nu volledig compleet gedocumenteerd en het begint op de pagina [Debriefing](https://github.com/ralfz123/frontend-data/wiki/Debriefing) (zie navigatie rechts onder het kopje **Proces**).
 <br/>
 
-- [x] De pagina [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F) heb ik uitgebreid met veel content. Er stond maar 1 zin op deze pagina wat FP inhoudt, maar dat is natuurlijk te weinig. Daarom heb ik dit aangevuld met overkoepelende FP principes en voorbeelden.
-
+### ✅ Pagina - [Wat is Functional Programming](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming)
+De pagina _Wat is Functional Programming_ heb ik uitgebreid met veel content. Er stond maar 1 zin op deze pagina wat FP inhoudt, maar dat is natuurlijk veel te weinig. Daarom heb ik dit aangevuld met overkoepelende FP principes en voorbeelden. Doordat ik research had gedaan naar deze principes, was het mij voor ook gelijk veel duidelijker wat FP inhoudt. Deze principes versterken erg de betekenis van FP.
 <br/>
 
-- [x] [Pagina](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns). Ik heb deze pagina opnieuw ingedeeld en hierin heb ik uitgelegd wat alle onderdelen binnen FP doen
+### ✅ Pagina - [Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
+Ik heb deze pagina opnieuw ingedeeld en hierin heb ik uitgelegd wat alle onderdelen binnen FP doen
+<br/>
 
+### ✅ Cleaning 
+Op de [Cleaning pagina van Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning) heb ik onder andere uitgeleged hoe je een nieuw array kunt maken en op welke verschillende manieren dit kan. Dit is een vorm van data cleaning. Verder staat op deze pagina ook een Complex Cleaning Patroon, wat ik hierboven uitgelegd heb.
+<br/>
 
+### ✅ Transforming
+lorem
+<br/>
+
+### ✅ Herindeling wiki
+De wiki heb ik geheel opnieuw ingedeeld. Ik heb dit gedaan, omdat ik meerdere malen als feedback kreeg dat mijn wiki niet echt overzichtelijk was. Onderdelen waren moeilijk te vinden, zeiden ze. Ik heb dit probleem aangepakt door opnieuw te kijken uit welke onderdelen mijn wiki bestaat en wat nou essentieel is. Ik ben dus eerst de navigatie gaan maken, om de onderdelen in hiërarchische volgorde de zetten. Vervolgens ben ik gaan kijken of er onderdelen in zaten die _niet_ relevant waren. Als dat zo was, heb ik die gelijk verwijderd. Verder heb ik goed gekeken waar een onderdeel verder uit kan bestaan (nesten). Dit heb ik dan toegepast, zodat de lezer goed wordt meegenomen en geleid in het verhaal.
