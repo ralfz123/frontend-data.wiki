@@ -4,7 +4,7 @@ Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kr
 * Vanuit een andere hoek te kijken naar de dataset en het onderwerp van de opdracht, en op basis daarvan een aantal sterke onderzoeksvragen bedenken.
 * Code te refactoren en helder na te gaan wat nou echt essentieel is om een goed **complex cleaning patroon** te schrijven.
 
-## Herkansing 🚀:
+## Herkansing 🚀
 lorem ipsum...
 
 ...namelijk;
