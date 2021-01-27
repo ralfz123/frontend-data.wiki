@@ -10,11 +10,17 @@ lorem ipsum...
 ...namelijk;
 
 - [x] Complex Cleaning pattern
+
 <br/>
+
 - [x] Concept toendertijd helemaal aangepast (staat beschreven in deze wiki)
+
 <br/>
+
 - [x] De pagina [Wat is Functional Programming?](https://github.com/ralfz123/frontend-data/wiki/Wat-is-Functional-Programming%3F) heb ik uitgebreid met veel content. Er stond maar 1 zin op deze pagina wat FP inhoudt, maar dat is natuurlijk te weinig. Daarom heb ik dit aangevuld met overkoepelende FP principes en voorbeelden.
+
 <br/>
+
 - [x] [Pagina](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns). Ik heb deze pagina opnieuw ingedeeld en hierin heb ik uitgelegd wat alle onderdelen binnen FP doen
 
 
