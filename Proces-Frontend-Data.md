@@ -1,4 +1,3 @@
-# ~~~ LINKS GOED LINKEN!
 # Wat heb ik geleerd?
 Ondanks ik een niet normale periode achter de rug heb en mij nog steeds in bevind, heb ik toch echt wel veel geleerd tijdens dit vak. Ik ben veel gevallen en heb dan ook zowat heel het internet afgezocht om de antwoorden op mijn vragen te vinden. Internet was mijn beste vriend, maar ook mijn tech-medestudenten om zeker niet te vergeten. Ik heb echt goede hulp gehad van mijn tech-medestudenten. Ze lieten mij nadenken en zoeken naar oplossingen. Als ik er echt niet uit kwam, hielpen ze mij. Echter ben ik wel telkens op een niveau gebleven  dat voor mij begrijpbaar en helder is. Tuurlijk heb ik nieuwe dingen geleerd, maar als er methodes waren die mij boven de pet gingen, heb ik dat niet toegepast (het gaat hier _niet_ om de verplichte onderdelen).
 
@@ -71,4 +70,4 @@ Ik heb de linter Prettier door al mijn bestanden heen gegooid. Dit zorgde voor e
 <br/>
 
 ### ✅ User Interface
-De UI is aangepast voor een betere UX (input buttons, geen zoom wanneer je op gemeente klikt (staat ook uit), betere kleuren van de kaart, legenda (dit hebben veel mensen niet, terwijl jullie dat wel verwachtten. Echter is het ook nog is duidelijker voor de user). Het proces van de iteratie's van de UI kan je [hier]() vinden.
+De UI is aangepast voor een betere UX (input buttons, geen zoom wanneer je op gemeente klikt (staat ook uit), betere kleuren van de kaart, legenda (dit hebben veel mensen niet, terwijl jullie dat wel verwachtten. Echter is het ook nog is duidelijker voor de user). Het proces van de iteratie's van de UI kan je [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-UI) vinden.
