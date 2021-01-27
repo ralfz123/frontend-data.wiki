@@ -4,7 +4,7 @@ Ondanks ik een niet normale periode achter de rug heb en mij nog steeds in bevin
 Op deze pagina vind je:
 * [Wat nou eindelijk parameters van een functie inhouden](#Functie-parameters)
 * [D3 ervaring](#D3-code)
-* [Herkansing :rocket:](#Herkansing-:rocket:)
+* [Herkansing 🚀](#Herkansing-:rocket:)
 
 ## Functie parameters
 Al die CMD-jaren heb ik nooit begrepen hoe parameters in een `function()` werken, maar nu snap ik dat eindelijk. Ik denk dat dat komt, doordat ik de hele tijd bezig ben geweest met het maken van functies en data mee te geven. Bij een andere functie moet je die data weer opvangen, maar soms wil je er dan een normalere naam aan geven. Bijvoorbeeld:
@@ -36,7 +36,7 @@ Hoewel ik nog nooit met D3 had gewerkt, vond ik het best moeilijk om er gelijk z
 
 Uiteindelijk snap ik nu wat het principe en de kracht van D3 is. Ik vond het ook echt leuk om, achteraf, mijn datavisualisatie te zien werken. Het heeft mij een hoop uren en energie gekost, maar met een werkend eindresultaat als dat geeft dat voor mij een voldaan gevoel.
 
-# Herkansing :rocket:
+# Herkansing 🚀 
 Allereerst wil ik even zeggen dat ik in de loop naar de herkansing erg veel geleerd heb en erg veel heb aangepast. Hierdoor is het voor mij meer helder wat de code (Javascript) precies doet en wat de werking ervan is. Eerst vond ik het maar moeilijk vinden wat de D3 code doet en hoe dat aansluit bij mijn _eigen_ geschreven code. Op het moment dat ik alle geneste functies uit die ene functie ging halen, luchtte het al een stuk meer op. De functies stonden los van elkaar en ik snapte eindelijk wat alles deed. Hierdoor kon ik verder gaan met het refactoren van de gehele `index.js` en het zo duidelijk mogelijk maken voor een andere developer.
 
 Tijdens deze periode ben ik mij ook steeds af gaan vragen: "_Is dit de juiste manier van schrijven?_" "_Is er geen andere, betere manier_?" "_Wat zegt het internet over de best practise van deze functie?_". Door er zo kritisch mee te zijn, ben ik steeds op grote dingen maar ook details ingegaan, omdat ik het allemaal perfect wilde hebben. Perfect is het nooit, maar een doel om het perfect te krijgen, heeft al veel effect. Hierdoor ben ik echt door een aantal iteratieslagen geweest van mijn code.
