@@ -1,4 +1,4 @@
-_Note: Zie [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-Functional-Programming#herkansing-) mijn herkansing/aanvulling op dit vak._
+_**Note**: Zie [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-Functional-Programming#herkansing-) mijn herkansing/aanvulling op dit vak._
 
 ***
 Welkom op mijn Functional Programming Wiki! 👋   
