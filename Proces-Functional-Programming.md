@@ -2,19 +2,15 @@
 Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kregen uitgelegd. Echter vond ik het wel super interessant om alles aangeleerd te krijgen. Zo heb ik geleerd om:
 * Vieze, smerige en naughty data op te schonen, zodat je data overhoudt waar je wèl iets mee kan.
 * Vanuit een andere hoek te kijken naar de dataset en het onderwerp van de opdracht, en op basis daarvan een aantal sterke onderzoeksvragen bedenken.
-* Code te refactoren en helder na te gaan wat nou echt essentieel is om een goed **complex cleaning patroon** te schrijven.
+* Code te refactoren en helder na te gaan wat nou echt essentieel is om een goed **complex cleaning patroon** te schrijven, zodat je schone en bruikbare data overhoudt.
 
 ## Herkansing 🚀
-
 De feedback van Laurens tijdens het eerste beoordelingsmoment was:
 _Hoofdvraag nog wel een tikkie algemeen lijkt me, het is bijna eent trivia vraag, je onderzoeksvraag in je readme is iets anders dan in je wiki staat toch? je moet denk ik nog meer experimenteren met de uitwerking van je concept (schetsen, exploraties doen van visualisatie types) , onderzoek naar functional programming kan nog wel wat uitggebreider, ik mis wat meer 'overkopelende' principes zoals pure en impure functies etc. ik zie nog niet heel veel code in je repo, dus moeilijk om te checken waar je echt FP principes hebt toegepast._
+_Bonus: Goed opgeschreven welke dataset je gaat gebruiken en wat de datapunten betekenen._ 
 
-_Goed opgeschreven welke dataset je gaat gebruiken en wat de datapunten betekenen._ 
 
-
-lorem ipsum...
-
-...namelijk;
+Aan de hand van de feedback die hierboven staat heb ik veel aangepast en opgevuld. Ik had tijdens het eerste beoordelingsmoment niet zo heel veel om te laten zien, want mijn wiki was onwijs slordig en onoverzichtelijk. Door na te gaan wat in de beoordelings rubric stond, wist ik wat ik allemaal nog moest doen. Ik heb erg veel tijd besteed aan het (functioneel) programmeren, maar ook zeer veel aan de wiki. Ik heb ervoor gezorgd dat de wiki compleet gevuld is met essentiële content. Ook is er eindelijk een duidelijk overzicht van wat er allemaal in de wiki te vinden is. Wel heb ik mijzelf steeds de vraag gesteld: _Is dit helder?_ _Is er geen betere/mooiere/kortere manier om dit te programmeren?_ Hierdoor bleef ik erg kritisch over mijn werk. De punten die ik gedaan heb voor de herkansing staan hieronder uitgelegd, namelijk;
 
 ### ✅ Concept
 Bij het eerste beoordelingsmoment waren we net pas begonnen met het bedenken van concepten. Ik had toen mijn proces van het concept nog helemaal niet goed gedocumenteerd. Hier kreeg ik ook feedback op dat het niet duidelijk was wat mijn concept was en hoe ik erop ben gekomen. Naarmate het vak vorderde, heb ik het proces van het concept helemaal gedocumenteerd en in verschillende onderdelen. Dit is nu volledig compleet gedocumenteerd en het begint op de pagina [Debriefing](https://github.com/ralfz123/frontend-data/wiki/Debriefing) (zie navigatie rechts onder het kopje **Proces**).

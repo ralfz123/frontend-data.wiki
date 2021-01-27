@@ -6,12 +6,16 @@
 - [Verzamelen](https://github.com/ralfz123/frontend-data/wiki/Verzamelen-data) van data
 ***
 # Transformeren van de data
+Het transformeren van data is nodig wanneer je data aangeleverd krijgt en je hebt het nodig, maar dan net in een andere vorm. Dat gaan we doen tijdens het transformeren van data 😄 ! Het meest voorkomende geval is dat een datastructuur wordt aangepast, door nesten bijvoorbeeld.
 
-Data nesten is trasnofmrnern, Dat heeft laruens gezegd in een PB naar mij. Nesten = transformeren.
+## Data keys nesten
+In het voorbeeld hieronder heb ik een stukje logica geschreven die het volgende probleem oplost: ik heb de data keys `tijdreisJaar` en `waaromTijdreizenNaarJaar` , maar ik wil deze losse data keys graag bij elkaar hebben, genest in een andere (nieuwe) data key genaamd `tijdreis`. Tevens wil ik wel graag lege waardes houden.
 
+**Hoe heb ik dat gedaan?** Ik heb een map()-functie geschreven die ervoor zorgt dat de lege waardes vervangen worden door `null`. In de return staat hoe elk dataobject eruit zou moeten zien. Daar nest ik de 2 data keys in een zelfgemaakte data key genaamd  `tijdreis`. 
+
+
+###### Code
 ```javascript
-// Combine with data key 'waaromTijdreizenNaarJaar' and nest in new self-created data key `tijdreis` and corrects the values
-// Only nesting works, replacing from / to - does not work yet.
 let nestedData = nestDataKeys(myData);
 console.log('Nested data:', nestedData);
 
@@ -22,12 +26,7 @@ function nestDataKeys(data) {
       element.waaromTijdreizenNaarJaar === ''
     ) {
       element.tijdreisJaar = null;
-    }
-
-    if (element.tijdreisJaar === '/') {
-      console.log('bevat een /');
-      element.tijdreisJaar === '-';
-      //   element.tijdreisJaar.replaceAll('/', 'xxx');
+      element.waaromTijdreizenNaarJaar = null;
     }
 
     return {
@@ -41,6 +40,9 @@ function nestDataKeys(data) {
   return dataObject;
 }
 ```
+
+###### Output
+<img src="img/dataobject-transform.png" alt="Uitkomst data object na transformeren" width=800>
 
 ## Code tweak n.a.v. feedbackmoment 
 Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekomen dat het handiger is om **niet** de incorrecte antwoorden eruit te filteren, maar juist te transformeren naar `null`. De betekenis van `null` is dat dit element moedwillig is weggelaten. De reden dat ik het dus transformeer naar `null` en dus deze waarde behoud, is omdat ik dan de data-rows behoud. Dat is alleen maar fijn, anders filter ik gelijk de hele data-row weg en dat is zonde, want dan gaat data van een specifieke data-row verloren.
