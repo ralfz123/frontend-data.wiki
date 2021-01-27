@@ -4,7 +4,7 @@ Ondanks ik een niet normale periode achter de rug heb en mij nog steeds in bevin
 Op deze pagina vind je:
 * [Wat nou eindelijk parameters van een functie inhouden](#Functie-parameters)
 * [D3 ervaring](#D3-code)
-* [Herkansing 🚀](#Herkansing-:rocket:)
+* [Herkansing 🚀](#Herkansing-)
 
 ## Functie parameters
 Al die CMD-jaren heb ik nooit begrepen hoe parameters in een `function()` werken, maar nu snap ik dat eindelijk. Ik denk dat dat komt, doordat ik de hele tijd bezig ben geweest met het maken van functies en data mee te geven. Bij een andere functie moet je die data weer opvangen, maar soms wil je er dan een normalere naam aan geven. Bijvoorbeeld:
