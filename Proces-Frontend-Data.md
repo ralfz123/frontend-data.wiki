@@ -46,15 +46,27 @@ Voor de herkansing/aanvulling heb ik goed tijd gestoken in het beter en duidelij
 _Deze aanpassingen zijn voor het grote gedeelte gedaan in de `d3/script/index.js` , die [hier](https://github.com/ralfz123/frontend-data/blob/main/d3/script/index.js) te vinden is._
 
 - [x]  Globale variabele aangemaakt voor een combinatie van 2 datasets
+
 <br/>
+
 - [x] Code refactored: Alle functies zaten in één functie ( `filteredDataset()` ) genest, maar ik heb ze nu allemaal als losse functies geschreven, waarvan sommigen elkaar aanroepen. Overige variabele en dubbele declaraties heb ik weggehaald. Echter werkt het gewoon nog hetzelfde, alleen is de code een stuk opgeschoond. (De werking ervan heb ik al uitgelegd bij het eerste beoordelingsmoment)
+
 <br/>
+
 - [x] De naming conventions heb ik geheel veranderd (van variabelen, functies, parameters (data)). Het zijn nu duidelijk beschrijvende namen die in 1 keer uitleggen waar het over gaat. Dat was eerst niet zo aan de orde, daardoor schepte het veel onduidelijkheid en was er constant verwarring. Dat is nu gelukkig opgelost.
+
 <br/>
+
 - [x] De UI is aangepast voor een betere UX (input buttons, geen zoom wanneer je op gemeente klikt (staat ook uit), betere kleuren van de kaart, legenda (dit hebben veel mensen niet, terwijl jullie dat wel verwachtten. Echter is het ook nog is duidelijker voor de user).
+
 <br/>
+
 - [x] Ik heb de linter Prettier door al mijn bestanden heen gegooid. Dit zorgde voor een frisse en heldere overview van de bestanden. De spacing vanaf de linkerkant is 1 tab en declaraties bevatten een semicolon op het einde.
+
 <br/>
+
 - [x] Ik heb de variabelen voorzien van een comment *achter* de regel code en ik heb de functies voorzien van een comment-uitleg *boven* de functie. Hierdoor kan een andere developer beter begrijpen wat het doel is van de code.
+
 <br/>
+
 - [x] Consistentie. Dat is het principe waar ik de laatste dagen erg mee bezig ben geweest. Ik heb dit vooral toegepast op het gebruik van code comments op variabelen & functies. Ik heb geprobeerd dit op een consistente manier te doen. Dit geldt ook voor de benaming van parameters van functies, variabelen en de functies zelf. Ook heb ik consistentie in het gebruik van dividers (grenslijnen die mijn code gescheiden houden). Steeds geef ik hier aan waar de code onder de grenslijn over gaat door het in de grenslijn te zetten. Door dit op een zo consistent mogelijke manier te doen, is het voor zowel andere developers als mijzelf erg handig en gebruiksvriendelijk. Door de consistentie raak je gewend aan de terminologie en de manier hoe een applicatie gebouwd is.
