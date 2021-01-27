@@ -1,5 +1,7 @@
-Welkom op mijn Functional Programming Wiki! 👋   
 _Note: Zie [hier](https://github.com/ralfz123/frontend-data/wiki/Proces-Functional-Programming#herkansing-rocket) mijn herkansing/aanvulling op dit vak._
+
+***
+Welkom op mijn Functional Programming Wiki! 👋   
 
 <p align="center">
 <img src="img/fp-meme.jpg" alt="Introductie afbeelding" width="300px" ">
