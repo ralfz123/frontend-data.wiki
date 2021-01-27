@@ -3,6 +3,8 @@ Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kr
 * Vieze, smerige en naughty data op te schonen, zodat je data overhoudt waar je wèl iets mee kan.
 * Vanuit een andere hoek te kijken naar de dataset en het onderwerp van de opdracht, en op basis daarvan een aantal sterke onderzoeksvragen bedenken.
 * Code te refactoren en helder na te gaan wat nou echt essentieel is om een goed **complex cleaning patroon** te schrijven, zodat je schone en bruikbare data overhoudt.
+* Met een kritische blik steeds opnieuw kijken waar ruimte is voor verbetering. Hoe kan ik de code nòg beter/korter/mooier/duidelijker schrijven? Is het helder voor de gebruiker? Ik heb hier veel van geleerd.
+* Feedback vragen van medestudenten, zodat ik die feedback kan verwerken en om te checken of zij mijn manier van werken snappen.
 
 ## Herkansing 🚀
 De feedback van Laurens tijdens het eerste beoordelingsmoment was:
