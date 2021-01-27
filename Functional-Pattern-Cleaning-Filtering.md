@@ -108,20 +108,18 @@ Er zijn naast correct ingevoerde antwoorden (voornamen) ook antwoorden zoals ```
 
 ###### Code
 ```javascript
-let checkedNames = allNames.map(function (name) {
-	return name == '-'
-		? null
-		: name == '/'
-		? null
-		: name == ''
-		? null
-		: name == 'geen'
-		? null
-		: name == 'nvt'
-		? null
-		: name.indexOf(' ') > 0
-		? null
-		: name;
+let checkedNames = allNames.map((name) => {
+  if (
+    name == '-' ||
+    name == '/' ||
+    name == '' ||
+    name == 'geen' ||
+    name == 'nvt' ||
+    name.indexOf(' ') > 0
+  ) {
+    return null;
+  }
+  return name;
 });
 console.log('(2A) Gecorrigeerde namenlijst', checkedNames); // List of ALL names, with 'null' mentioning
 
@@ -137,15 +135,15 @@ Ik kan er ook voor kiezen om deze incorrecte antwoorden eruit te filteren. Dat d
 ###### Code
 ```javascript
 // Filters out a list of incorrect answers
-let filteredNames = allNames.filter(function (name) {
-	return (
-		name != '-' &&
-		name != '/' &&
-		name != '' &&
-		name != 'geen' &&
-		name != 'nvt' &&
-		name.indexOf(' ') < 1 // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
-	); 
+let filteredNames = allNames.filter((name) => {
+  return (
+    name != '-' &&
+    name != '/' &&
+    name != '' &&
+    name != 'geen' &&
+    name != 'nvt' &&
+    name.indexOf(' ') < 1 // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
+  );
 });
 console.log('(2B) Namenlijst gefilterd (zonder incorrecte antwoorden)', filteredNames); // List of FILTERED names
 ```
