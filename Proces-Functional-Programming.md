@@ -29,15 +29,34 @@ De pagina _Wat is Functional Programming_ heb ik uitgebreid met veel content. Er
 <br/>
 
 ### ✅ Pagina - [Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Patterns)
-Ik heb deze pagina opnieuw ingedeeld en hierin heb ik uitgelegd wat alle onderdelen binnen FP doen
+Deze pagina is de startpagina van de Functional Patterns die ik heb gemaakt. Ik heb deze pagina opgedeeld in 3 onderdelen, namelijk;
+- Cleaning/Fitering van data
+- Transformeren van data
+- Verzamelen van data
+
+Dit is een navigatie en elk onderdeel bevat meer informatie over dat onderdeel. Op deze manier is het voor de lezer overzichtelijk waar hij bepaalde informatie kan lezen. Ook is er goed nagedacht wat er in de pagina's komt te staan. De pagina's bevatten compleet gedocumenteerde code-voorbeelden.
 <br/>
 
-### ✅ Cleaning 
-Op de [Cleaning pagina van Functional Patterns](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning) heb ik onder andere uitgeleged hoe je een nieuw array kunt maken en op welke verschillende manieren dit kan. Dit is een vorm van data cleaning. Verder staat op deze pagina ook een Complex Cleaning Patroon, wat ik hierboven uitgelegd heb.
+### ✅ Pagina - [Cleaning/Filtering](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning-Filtering)
+Op de Cleaning/Filtering pagina van Functional Patterns heb ik onder andere uitgeleged hoe je een nieuw array kunt maken en op welke verschillende manieren dit kan. Dit is een vorm van data cleaning. Verder staat op deze pagina ook een Complex Cleaning Patroon, wat ik hierboven uitgelegd heb. Hierin komt ook zeker filtering aan bod.
 <br/>
 
-### ✅ Transforming
-lorem
+### ✅ Pagina - [Transforming](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren)
+Op deze pagina leg ik uit hoe ik omga met data transforming. Ook ben ik bezig geweest met het transformeren van twee data keys: `tijdreisJaar` en `waaromTijdreizenNaarJaar`. Deze twee data keys wilde ik in elkaar nesten onder een data key genaamd `tijdreis`. Dit is echter niet gelukt omdat, ...
+
+ zodat het zo eruitziet:
+
+```js
+{
+    ...
+    tijdreis: {
+        tijdreisJaar: "01-05-1945",
+        waaromTijdreizenNaarJaar: 'Middeleeuwen heb ik altijd al tof gevonden'
+    },
+
+    ...
+}
+```
 <br/>
 
 ### ✅ Herindeling wiki
