@@ -16,10 +16,6 @@ lorem ipsum...
 
 ...namelijk;
 
-### ✅ Complex Cleaning Patroon
-Ik heb een Complex Cleaning Patroon geschreven die in een paar stappen een aantal cleaning-onderdelen doorgaat. Deze stappen zijn functies die de volgende functie weer aanroept, een zogenoemde _function chain_. Dit heb ik gemaakt, omdat dit onderdeel miste bij het eerste beoordelingmoment. Het was aan het begin vooral even zoeken wat dit patroon precies moest doen. Maar toen ik een doel voor mezelf stelde, ging ik dat uitschrijven in code comments en van boven naar beneden dat uitwerken met code. Uiteindelijk is het gelukt en heb ik er ook best wel veel van geleerd. Van vieze, smerige data kan je met behulp van het Complex Cleaning Patroon hele schone en heldere data maken. Het Complex Cleaning Patroon is [hier](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning#Complex-Cleaning-Patroon) gedocumenteerd. Ik heb naderhand het Complex Cleaning Patroon ook nog van ES5 van ES6 getransformeerd. De normale 'regular' functies zijn vervangen door arrow functies. Bovendien heb ik sommige functies herschreven, zodat ze korter worden en dat het meteen duidelijk is wat het doel van die functie is.
-<br/>
-
 ### ✅ Concept
 Bij het eerste beoordelingsmoment waren we net pas begonnen met het bedenken van concepten. Ik had toen mijn proces van het concept nog helemaal niet goed gedocumenteerd. Hier kreeg ik ook feedback op dat het niet duidelijk was wat mijn concept was en hoe ik erop ben gekomen. Naarmate het vak vorderde, heb ik het proces van het concept helemaal gedocumenteerd en in verschillende onderdelen. Dit is nu volledig compleet gedocumenteerd en het begint op de pagina [Debriefing](https://github.com/ralfz123/frontend-data/wiki/Debriefing) (zie navigatie rechts onder het kopje **Proces**).
 <br/>
@@ -38,23 +34,24 @@ Dit is een navigatie en elk onderdeel bevat meer informatie over dat onderdeel. 
 <br/>
 
 ### ✅ Pagina - [Cleaning/Filtering](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning-Filtering)
-Op de Cleaning/Filtering pagina van Functional Patterns heb ik onder andere uitgeleged hoe je een nieuw array kunt maken en op welke verschillende manieren dit kan. Dit is een vorm van data cleaning. Verder staat op deze pagina ook een Complex Cleaning Patroon, wat ik hierboven uitgelegd heb. Hierin komt ook zeker filtering aan bod.
+Op de Cleaning/Filtering pagina van Functional Patterns heb ik onder andere uitgeleged hoe je een nieuw array kunt maken en op welke verschillende manieren dit kan. Dit is een vorm van data cleaning. Verder staat op deze pagina ook een Complex Cleaning Patroon, wat ik hieronder uitgelegd heb. Hierin komt ook zeker filtering aan bod.
+<br/>
+
+### ✅ Complex Cleaning Patroon
+Ik heb een Complex Cleaning Patroon geschreven die in een paar stappen een aantal cleaning-onderdelen doorgaat. Deze stappen zijn functies die de volgende functie weer aanroept, een zogenoemde _function chain_. Dit heb ik gemaakt, omdat dit onderdeel miste bij het eerste beoordelingmoment. Het was aan het begin vooral even zoeken wat dit patroon precies moest doen. Maar toen ik een doel voor mezelf stelde, ging ik dat uitschrijven in code comments en van boven naar beneden dat uitwerken met code. Uiteindelijk is het gelukt en heb ik er ook best wel veel van geleerd. Van vieze, smerige data kan je met behulp van het Complex Cleaning Patroon hele schone en heldere data maken. Het Complex Cleaning Patroon is [hier](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Cleaning#Complex-Cleaning-Patroon) gedocumenteerd. Ik heb naderhand het Complex Cleaning Patroon ook nog van ES5 van ES6 getransformeerd. De normale 'regular' functies zijn vervangen door arrow functies. Bovendien heb ik sommige functies herschreven, zodat ze korter worden en dat het meteen duidelijk is wat het doel van die functie is.
 <br/>
 
 ### ✅ Pagina - [Transforming](https://github.com/ralfz123/frontend-data/wiki/Functional-Pattern-Transformeren)
-Op deze pagina leg ik uit hoe ik omga met data transforming. Ook ben ik bezig geweest met het transformeren van twee data keys: `tijdreisJaar` en `waaromTijdreizenNaarJaar`. Deze twee data keys wilde ik in elkaar nesten onder een data key genaamd `tijdreis`. Dit is echter niet gelukt omdat, ...
+Op deze pagina leg ik uit hoe ik omga met data transforming. Ook ben ik bezig geweest met het transformeren van twee data keys: `tijdreisJaar` en `waaromTijdreizenNaarJaar`. Deze twee data keys heb ik samen genest onder een zelf verzonnen data key genaamd `tijdreis`. Ik heb dit gedaan om aan te tonen dat ik dit beheers en ik heb dit ook uiteindelijk gebruikt bij Frontend-Data. Echter merkte Laurens dit ook op toen hij mijn wiki ging bekijken, dat hij dit miste, dat is ook zeker een reden dat ik dit heb uitgewerkt. Het is mij nu een stuk duidelijker wat het verschil is tussen de verschillende manieren van het behandelen (schoonmaken) van data.
 
- zodat het zo eruitziet:
+Hieronder laat ik zien hoe zo'n data object eruit ziet:
 
 ```js
 {
-    ...
     tijdreis: {
-        tijdreisJaar: "01-05-1945",
-        waaromTijdreizenNaarJaar: 'Middeleeuwen heb ik altijd al tof gevonden'
+        tijdreisJaar: "05-05-1945",
+        waaromTijdreizenNaarJaar: 'Bevrijdingsdag'
     },
-
-    ...
 }
 ```
 <br/>

@@ -5,6 +5,7 @@
 
 - [Verzamelen](https://github.com/ralfz123/frontend-data/wiki/Verzamelen-data) van data
 ***
+# Transformeren van de data
 
 Data nesten is trasnofmrnern, Dat heeft laruens gezegd in een PB naar mij. Nesten = transformeren.
 
@@ -41,10 +42,7 @@ function nestDataKeys(data) {
 }
 ```
 
-
-
-
-## Transformeren van de data
+## Code tweak n.a.v. feedbackmoment 
 Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekomen dat het handiger is om **niet** de incorrecte antwoorden eruit te filteren, maar juist te transformeren naar `null`. De betekenis van `null` is dat dit element moedwillig is weggelaten. De reden dat ik het dus transformeer naar `null` en dus deze waarde behoud, is omdat ik dan de data-rows behoud. Dat is alleen maar fijn, anders filter ik gelijk de hele data-row weg en dat is zonde, want dan gaat data van een specifieke data-row verloren.
 
 Ik heb dit opgelost met de [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) en dat bevalt mij erg goed, omdat het lekker overzichtelijk en fijn werken is. Je kan in een oogopslag zien wat de functie doet. Hieronder zie je de code ervan.
